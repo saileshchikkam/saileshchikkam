@@ -1,0 +1,381 @@
+[
+  {
+    "name": "SideDock",
+    "description": "Local-first Windows edge dock for clipboard history, offline screenshot OCR, notes, file reuse and focus-aware quick paste.",
+    "homepage": "https://github.com/saileshchikkam/SideDock/releases/tag/v1.0.2",
+    "topics": [
+      "python",
+      "pyside6",
+      "windows",
+      "clipboard-manager",
+      "ocr",
+      "desktop-app",
+      "productivity"
+    ]
+  },
+  {
+    "name": "Agentic_PharmaCo_Intelligence_Platform_APIP",
+    "description": "Human-in-the-loop pharmacovigilance and ADR reporting research platform with bounded MedAssist ML experiments; not clinically validated.",
+    "homepage": "",
+    "topics": [
+      "pharmacovigilance",
+      "agentic-ai",
+      "rag",
+      "machine-learning",
+      "react",
+      "typescript",
+      "healthcare"
+    ]
+  },
+  {
+    "name": "OptiForge.Ai",
+    "description": "AI-assisted code transformation and optimization for Python, C++ and Java, with compilation, finite-case verification and runtime benchmarking.",
+    "homepage": "https://optiforge-ai.onrender.com/",
+    "topics": [
+      "python",
+      "gradio",
+      "llm",
+      "code-optimization",
+      "benchmarking",
+      "compilers"
+    ]
+  },
+  {
+    "name": "signal-ai",
+    "description": "Meeting intelligence workspace with on-device Whisper transcription, Qwen-generated draft briefs and Markdown export.",
+    "homepage": "https://signal-ai-seven.vercel.app/",
+    "topics": [
+      "speech-recognition",
+      "whisper",
+      "llm",
+      "transformers-js",
+      "onnx",
+      "meeting-assistant"
+    ]
+  },
+  {
+    "name": "VisionLensAi",
+    "description": "Interactive computer vision studio with image statistics, filters, educational CV visualizations and on-device Vision Transformer classification.",
+    "homepage": "https://vision-lens-ai.vercel.app/",
+    "topics": [
+      "computer-vision",
+      "image-classification",
+      "vision-transformer",
+      "react",
+      "typescript",
+      "transformers-js"
+    ]
+  },
+  {
+    "name": "SaaS-base-Hate-Speech-detection-Egine",
+    "description": "Human-assisted text moderation research demo with CountVectorizer, Multinomial Naive Bayes and reproducible holdout evaluation.",
+    "homepage": "https://moderation-lab-eight.vercel.app/",
+    "topics": [
+      "machine-learning",
+      "nlp",
+      "text-classification",
+      "scikit-learn",
+      "naive-bayes",
+      "responsible-ai"
+    ]
+  },
+  {
+    "name": "AI_Project_Review_Board",
+    "description": "AI project review workspace with three reviewer personas, sequential discussion and chair reports using browser inference or local Ollama.",
+    "homepage": "https://ai-project-review-board.vercel.app/",
+    "topics": [
+      "llm",
+      "ai-agents",
+      "ollama",
+      "transformers-js",
+      "python",
+      "project-review"
+    ]
+  },
+  {
+    "name": "AI-Pharmacovigilance-Chatbot",
+    "description": "Educational pharmacovigilance and fictional ADR reporting demo with optional local Ollama inference.",
+    "homepage": "https://saileshchikkam.github.io/AI-Pharmacovigilance-Chatbot/",
+    "topics": [
+      "pharmacovigilance",
+      "chatbot",
+      "ollama",
+      "python",
+      "healthcare"
+    ]
+  },
+  {
+    "name": "ascend-habit-tracker",
+    "description": "Habit tracking and personal productivity app with streaks, XP, focus timer, journaling and local device persistence.",
+    "homepage": "https://my-habit-traker-rho.vercel.app/",
+    "topics": [
+      "habit-tracker",
+      "productivity",
+      "react",
+      "typescript",
+      "firebase",
+      "pomodoro"
+    ]
+  },
+  {
+    "name": "AI_Research_Paper_Accelerator",
+    "description": "AI-assisted research workspace for PDF reading, document synthesis, summaries, study notes and flashcards.",
+    "homepage": "https://ai-research-paper-accelerator.vercel.app/",
+    "topics": [
+      "research",
+      "react",
+      "typescript",
+      "gemini",
+      "document-analysis",
+      "ai"
+    ]
+  },
+  {
+    "name": "AI_Research_Paper_Acceleratorr",
+    "description": "Alternate development repository for the AI research-paper accelerator workspace.",
+    "homepage": "https://ai-research-paper-acceleratorr-s4fb.vercel.app/",
+    "topics": [
+      "research",
+      "typescript",
+      "ai",
+      "web-app"
+    ]
+  },
+  {
+    "name": "Xebia-LMS-project",
+    "description": "Learning management platform project developed for Xebia.",
+    "homepage": "https://xebia-lms-project.vercel.app/",
+    "topics": [
+      "learning-management-system",
+      "typescript",
+      "education",
+      "web-app"
+    ]
+  },
+  {
+    "name": "GEN-Ai",
+    "description": "Hands-on learning repository for Python, machine learning, NLP and generative AI experiments.",
+    "homepage": "",
+    "topics": [
+      "python",
+      "machine-learning",
+      "nlp",
+      "generative-ai",
+      "learning"
+    ]
+  },
+  {
+    "name": "llm_engineering",
+    "description": "LLM engineering course materials, exercises and community notebooks; learning repository, not a standalone original product.",
+    "homepage": "",
+    "topics": [
+      "llm",
+      "coursework",
+      "jupyter-notebook",
+      "learning"
+    ]
+  },
+  {
+    "name": "Google-DeepMind---Ai-Research-Foundations",
+    "description": "AI research foundations coursework with language-model probability, n-gram and transformer laboratory notebooks.",
+    "homepage": "",
+    "topics": [
+      "ai-research",
+      "language-models",
+      "jupyter-notebook",
+      "coursework"
+    ]
+  },
+  {
+    "name": "Recommendation-System-Movies-",
+    "description": "Movie recommendation system project placeholder; currently documentation only.",
+    "homepage": "",
+    "topics": [
+      "recommender-systems",
+      "machine-learning",
+      "project-planning"
+    ]
+  },
+  {
+    "name": "signal-ai---AI_Meeting_Intelligence",
+    "description": "Earlier Signal meeting intelligence repository with preserved research notebook, web prototype and model smoke tests.",
+    "homepage": "",
+    "topics": [
+      "whisper",
+      "llm",
+      "speech-recognition",
+      "project-history"
+    ]
+  },
+  {
+    "name": "SaileshPortfolio",
+    "description": "Earlier TypeScript personal portfolio and developer showcase with theme switching and project sections.",
+    "homepage": "",
+    "topics": [
+      "portfolio",
+      "typescript",
+      "react",
+      "web-development"
+    ]
+  },
+  {
+    "name": "staticpersonalwebsite",
+    "description": "Earlier static personal website built with HTML, CSS and JavaScript.",
+    "homepage": "",
+    "topics": [
+      "portfolio",
+      "html",
+      "css",
+      "javascript",
+      "learning"
+    ]
+  },
+  {
+    "name": "my-node-app-2",
+    "description": "Node.js learning project with a JavaScript application entry point.",
+    "homepage": "",
+    "topics": [
+      "nodejs",
+      "javascript",
+      "learning"
+    ]
+  },
+  {
+    "name": "Valentine-s-Wish-Project",
+    "description": "Reserved Valentine wish project repository; currently empty.",
+    "homepage": "",
+    "topics": [
+      "project-placeholder"
+    ]
+  },
+  {
+    "name": "Valentines_wish",
+    "description": "Small Python Valentine wish project.",
+    "homepage": "",
+    "topics": [
+      "python",
+      "mini-project"
+    ]
+  },
+  {
+    "name": "DSA_Quick_Prep",
+    "description": "Java data structures and algorithms practice for interview preparation, including arrays and bit manipulation.",
+    "homepage": "",
+    "topics": [
+      "java",
+      "data-structures",
+      "algorithms",
+      "interview-preparation"
+    ]
+  },
+  {
+    "name": "SaileshDevLogs",
+    "description": "Public learning logs documenting coding, DSA, AI/ML, automation and software development practice.",
+    "homepage": "",
+    "topics": [
+      "developer-journal",
+      "learning",
+      "java",
+      "dsa"
+    ]
+  },
+  {
+    "name": "rock-paper-scissors-python",
+    "description": "Python rock-paper-scissors game for practicing conditional logic and user interaction.",
+    "homepage": "",
+    "topics": [
+      "python",
+      "game",
+      "beginner-project"
+    ]
+  },
+  {
+    "name": "Password_Generator_App",
+    "description": "Python password generator practice project.",
+    "homepage": "",
+    "topics": [
+      "python",
+      "password-generator",
+      "beginner-project"
+    ]
+  },
+  {
+    "name": "HangMan-Game",
+    "description": "Python Hangman word-guessing game with stage illustrations.",
+    "homepage": "",
+    "topics": [
+      "python",
+      "hangman",
+      "game",
+      "beginner-project"
+    ]
+  },
+  {
+    "name": "Caeser_Cipher_Project.py",
+    "description": "Python Caesar cipher learning project for basic text encoding and decoding.",
+    "homepage": "",
+    "topics": [
+      "python",
+      "caesar-cipher",
+      "learning"
+    ]
+  },
+  {
+    "name": "Silent_Auction_Program.py",
+    "description": "Python silent auction practice program for collecting bids and determining a winner.",
+    "homepage": "",
+    "topics": [
+      "python",
+      "beginner-project",
+      "learning"
+    ]
+  },
+  {
+    "name": "Calculator_sys.py",
+    "description": "Python calculator practice project for basic arithmetic operations.",
+    "homepage": "",
+    "topics": [
+      "python",
+      "calculator",
+      "beginner-project"
+    ]
+  },
+  {
+    "name": "Guess_the_number.py",
+    "description": "Reserved number-guessing project repository; currently empty.",
+    "homepage": "",
+    "topics": [
+      "project-placeholder"
+    ]
+  },
+  {
+    "name": "Guess_the_Number",
+    "description": "Python number-guessing game for practicing loops, conditions and input handling.",
+    "homepage": "",
+    "topics": [
+      "python",
+      "game",
+      "beginner-project"
+    ]
+  },
+  {
+    "name": "Higher_Lower_Game.py",
+    "description": "Python higher-or-lower guessing game with a local dataset.",
+    "homepage": "",
+    "topics": [
+      "python",
+      "game",
+      "beginner-project"
+    ]
+  },
+  {
+    "name": "Coffee_Machine_Project.py",
+    "description": "Python coffee machine simulation for practicing program logic and state management.",
+    "homepage": "",
+    "topics": [
+      "python",
+      "simulation",
+      "beginner-project"
+    ]
+  }
+]

@@ -91,6 +91,10 @@ My interests lie at the intersection of **AI research, LLM engineering, agentic 
 
 **[APIP — Agentic Pharma Intelligence Platform](https://github.com/saileshchikkam/Agentic_PharmaCo_Intelligence_Platform_APIP)** — human-in-the-loop ADR reporting, specialist review, evidence retrieval and experimental MedAssist ML research. Not a clinical diagnosis or official regulatory submission service.
 
+### Product evidence
+
+SideDock recorded **36 installer asset downloads** across releases v1.0.0–v1.0.2 as of 29 November 2026 (IST). Downloads are not unique users or successful installations. [View dated evidence and measurement limitations](docs/product-evidence.md).
+
 ## Project Directory
 
 ### AI & ML research / engineering
