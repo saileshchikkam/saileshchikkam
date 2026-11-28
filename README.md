@@ -14,10 +14,10 @@
 <p>
 <a href="https://www.linkedin.com/in/sailesh-chikkam-ba58952ab/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 <a href="https://github.com/saileshchikkam?tab=repositories"><img src="https://img.shields.io/badge/GitHub-My_Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub projects" /></a>
-<a href="https://optiforge-ai.onrender.com"><img src="https://img.shields.io/badge/OptiForge.AI-Try_It-334155?style=for-the-badge&logo=vercel&logoColor=white" alt="Try OptiForge AI" /></a>
+<a href="https://optiforge-ai.onrender.com"><img src="https://img.shields.io/badge/OptiForge.AI-Try_It-334155?style=for-the-badge&logo=render&logoColor=white" alt="Try OptiForge AI" /></a>
 <a href="https://github.com/saileshchikkam/SideDock/releases/download/v1.0.2/SideDock-Setup-1.0.2.exe"><img src="https://img.shields.io/badge/SideDock-Install_for_Windows-30343A?style=for-the-badge&logo=windows&logoColor=white" alt="Download official SideDock setup EXE directly" /></a>
 </p>
-<p><strong>Explore my work:</strong> <a href="https://ai-research-paper-acceleratorr.vercel.app">ResearchMind AI</a> &nbsp;·&nbsp; <a href="https://optiforge-ai.onrender.com">OptiForge.AI</a> &nbsp;·&nbsp; <a href="https://github.com/saileshchikkam/SideDock">SideDock for Windows</a> &nbsp;·&nbsp; <a href="https://github.com/saileshchikkam?tab=repositories">All repositories</a></p>
+<p><strong>Explore my work:</strong> <a href="https://ai-research-paper-accelerator.vercel.app/">ResearchMind AI</a> &nbsp;·&nbsp; <a href="https://signal-ai-seven.vercel.app/">Signal</a> &nbsp;·&nbsp; <a href="https://github.com/saileshchikkam/SideDock">SideDock for Windows</a> &nbsp;·&nbsp; <a href="#live-applications">All live apps</a> &nbsp;·&nbsp; <a href="#project-directory">Project directory</a></p>
 <img src="https://komarev.com/ghpvc/?username=saileshchikkam&label=PROFILE%20VIEWS&color=64748b&style=flat-square" alt="Profile views" />
 
 </div>
@@ -71,62 +71,65 @@ My interests lie at the intersection of **AI research, LLM engineering, agentic 
 
 **[Full features, shortcuts and safe installation guide →](https://github.com/saileshchikkam/SideDock#install-sidedock)**
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### Live applications
 
-### 🧬 APIP
-**Agentic Pharma Intelligence Platform**
+| Project | What it does | Technology | Try it |
+|:---|:---|:---|:---|
+| [ResearchMind AI](https://github.com/saileshchikkam/AI_Research_Paper_Accelerator) | Research workspace, PDF analysis and study tools | React · TypeScript · Gemini | [Open app](https://ai-research-paper-accelerator.vercel.app/) |
+| [Signal](https://github.com/saileshchikkam/signal-ai) | Meeting transcription and structured briefs; optional browser-based AI | Whisper · Qwen · Transformers.js | [Open app](https://signal-ai-seven.vercel.app/) |
+| [AI Project Review Board](https://github.com/saileshchikkam/AI_Project_Review_Board) | Three reviewer personas and a chair report; shared browser model or local Ollama models | Qwen · Transformers.js · Ollama · Python | [Open app](https://ai-project-review-board.vercel.app/) |
+| [VisionLens AI](https://github.com/saileshchikkam/VisionLensAi) | Image metrics, interactive CV tools and on-device image classification | React · TypeScript · Canvas · ViT | [Open app](https://vision-lens-ai.vercel.app/) |
+| [Moderation Lab](https://github.com/saileshchikkam/SaaS-base-Hate-Speech-detection-Egine) | Human-review text classification research demo using a trained Naive Bayes model | scikit-learn · NLTK · Python · JavaScript | [Open app](https://moderation-lab-eight.vercel.app/) |
+| [PV Assistant](https://github.com/saileshchikkam/AI-Pharmacovigilance-Chatbot) | Educational ADR reporting demo; optional local Ollama integration | Python · Ollama · JavaScript | [Open guided demo](https://saileshchikkam.github.io/AI-Pharmacovigilance-Chatbot/) |
+| [Ascend Habit Tracker](https://github.com/saileshchikkam/ascend-habit-tracker) | Habits, streaks, XP, focus timer and journal; device mode | React · TypeScript · Firebase | [Open app](https://my-habit-traker-rho.vercel.app/) |
+| [OptiForge.AI](https://github.com/saileshchikkam/OptiForge.Ai) | Code translation, validation and benchmarking workflow | Python · Java · C++ · LLMs | [Open app](https://optiforge-ai.onrender.com/) |
+| [Xebia LMS](https://github.com/saileshchikkam/Xebia-LMS-project) | Learning management platform project | TypeScript | [Open app](https://xebia-lms-project.vercel.app/) |
 
-A multi-agent AI platform for patient assistance, adverse drug reaction reporting, and pharmacovigilance decision support.
+> **Demo notes:** PV Assistant is educational, not a clinical service. Moderation Lab is a research prototype, not autonomous enforcement. Signal, Review Board and VisionLens download optional browser model weights. Ascend's verified public mode stores data on the device; cloud sign-in requires Firebase configuration. OptiForge's existing Render URL and PV Assistant's Pages URL are retained from the project links; direct reachability could not be rechecked here.
 
-**Focus:** Multi-Agent AI · RAG · NLP · FastAPI
+### Flagship research in development
 
-`In Active Development`
+**[APIP — Agentic Pharma Intelligence Platform](https://github.com/saileshchikkam/Agentic_PharmaCo_Intelligence_Platform_APIP)** — human-in-the-loop ADR reporting, specialist review, evidence retrieval and experimental MedAssist ML research. Not a clinical diagnosis or official regulatory submission service.
 
-</td>
-<td width="50%" valign="top">
+## Project Directory
 
-### 🧠 ResearchMind AI
-**AI Research Paper Accelerator**
+### AI & ML research / engineering
 
-An AI-assisted research workspace for document analysis, retrieval, summarization, and research productivity.
+- [Agentic_PharmaCo_Intelligence_Platform_APIP](https://github.com/saileshchikkam/Agentic_PharmaCo_Intelligence_Platform_APIP) — in active development; human-in-the-loop pharmacovigilance and experimental MedAssist research
+- [GEN-Ai](https://github.com/saileshchikkam/GEN-Ai)
+- [llm_engineering](https://github.com/saileshchikkam/llm_engineering)
+- [Google-DeepMind---Ai-Research-Foundations](https://github.com/saileshchikkam/Google-DeepMind---Ai-Research-Foundations)
+- [Recommendation-System-Movies-](https://github.com/saileshchikkam/Recommendation-System-Movies-)
+- [AI_Research_Paper_Acceleratorr](https://github.com/saileshchikkam/AI_Research_Paper_Acceleratorr) · [Alternate research app](https://ai-research-paper-acceleratorr-s4fb.vercel.app/)
+- [signal-ai---AI_Meeting_Intelligence](https://github.com/saileshchikkam/signal-ai---AI_Meeting_Intelligence)
 
-**Stack:** React · TypeScript · LLMs · RAG · Node.js
+### Web, full-stack & portfolios
 
-[Live Application](https://ai-research-paper-acceleratorr.vercel.app)
+- [SaileshPortfolio](https://github.com/saileshchikkam/SaileshPortfolio)
+- [staticpersonalwebsite](https://github.com/saileshchikkam/staticpersonalwebsite)
+- [my-node-app-2](https://github.com/saileshchikkam/my-node-app-2)
+- [Valentine-s-Wish-Project](https://github.com/saileshchikkam/Valentine-s-Wish-Project)
+- [Valentines_wish](https://github.com/saileshchikkam/Valentines_wish)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+### Learning, DSA & developer logs
 
-### ⚡ OptiForge.AI
-**Intelligent Code Optimization**
+- [DSA_Quick_Prep](https://github.com/saileshchikkam/DSA_Quick_Prep)
+- [SaileshDevLogs](https://github.com/saileshchikkam/SaileshDevLogs)
 
-An AI-assisted source code optimization workflow with analysis, transformation, validation, and benchmarking.
+### Python foundations & mini projects
 
-**Stack:** Python · Java · C++ · LLMs
+- [rock-paper-scissors-python](https://github.com/saileshchikkam/rock-paper-scissors-python)
+- [Password_Generator_App](https://github.com/saileshchikkam/Password_Generator_App)
+- [HangMan-Game](https://github.com/saileshchikkam/HangMan-Game)
+- [Caeser_Cipher_Project.py](https://github.com/saileshchikkam/Caeser_Cipher_Project.py)
+- [Silent_Auction_Program.py](https://github.com/saileshchikkam/Silent_Auction_Program.py)
+- [Calculator_sys.py](https://github.com/saileshchikkam/Calculator_sys.py)
+- [Guess_the_number.py](https://github.com/saileshchikkam/Guess_the_number.py)
+- [Guess_the_Number](https://github.com/saileshchikkam/Guess_the_Number)
+- [Higher_Lower_Game.py](https://github.com/saileshchikkam/Higher_Lower_Game.py)
+- [Coffee_Machine_Project.py](https://github.com/saileshchikkam/Coffee_Machine_Project.py)
 
-[Explore Application](https://optiforge-ai.onrender.com)
-
-</td>
-<td width="50%" valign="top">
-
-### 🔎 Vision Lens
-**Computer Vision Project**
-
-An exploration of intelligent visual analysis and AI-powered image understanding.
-
-**Focus:** Computer Vision · Python · AI/ML
-
-`Project Showcase`
-
-</td>
-</tr>
-</table>
-
-<p align="center"><a href="https://github.com/saileshchikkam?tab=repositories"><strong>Explore All Repositories →</strong></a></p>
+<p align="center"><a href="https://github.com/saileshchikkam?tab=repositories"><strong>Explore all public repositories →</strong></a></p>
 
 ---
 
@@ -228,7 +231,7 @@ I believe the best way to understand technology is to **build with it, break it,
 <a href="https://github.com/saileshchikkam"><img src="https://img.shields.io/badge/GitHub-Follow_My_Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow my work on GitHub" /></a>
 </p>
 
-<p><a href="https://www.linkedin.com/in/sailesh-chikkam-ba58952ab/">Professional connections</a> &nbsp;·&nbsp; <a href="https://github.com/saileshchikkam?tab=repositories">Open-source projects</a> &nbsp;·&nbsp; <a href="https://ai-research-paper-acceleratorr.vercel.app">ResearchMind AI</a> &nbsp;·&nbsp; <a href="https://optiforge-ai.onrender.com">OptiForge.AI</a></p>
+<p><a href="https://www.linkedin.com/in/sailesh-chikkam-ba58952ab/">Professional connections</a> &nbsp;·&nbsp; <a href="https://github.com/saileshchikkam?tab=repositories">Open-source projects</a> &nbsp;·&nbsp; <a href="https://ai-research-paper-accelerator.vercel.app/">ResearchMind AI</a> &nbsp;·&nbsp; <a href="https://optiforge-ai.onrender.com">OptiForge.AI</a></p>
 
 <sub>AI / ML · LLM Engineering · Agentic AI · Full-Stack Development</sub>
 
