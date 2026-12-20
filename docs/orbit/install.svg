@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="217" height="40" viewBox="0 0 217 40">
-  <rect x=".5" y=".5" width="216" height="39" rx="20" fill="#ffed56" stroke="#e8d331"/>
-  <text x="17" y="25.5" font-family="Arial, sans-serif" font-weight="bold" font-size="15" fill="#101017">Windows installer</text>
-  <path d="M-5 5L5 -5M-4 -5H5V4" transform="translate(196 20)" stroke="#101017" stroke-width="2" fill="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="253" height="46" viewBox="0 0 253 46">
+  <rect x="1" y="1" width="251" height="44" rx="22" fill="#ffed56" stroke="#e5cf38"/>
+  <text x="18" y="29" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="18" font-weight="bold" fill="#101017">Install for Windows</text>
+  <path d="M-5 5L5 -5M-4 -5H5V4" transform="translate(232 23)" stroke="#101017" stroke-width="2.5" fill="none"/>
 </svg>

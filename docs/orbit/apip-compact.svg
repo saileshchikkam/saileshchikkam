@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="515" viewBox="0 0 620 515" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif">
+<title>APIP</title>
+<style>
+  text{font-weight:700}
+  .paper{fill:#101017}.ink{fill:#faf7ed}.muted{fill:#c6baff}
+  @media(prefers-color-scheme:light){.paper{fill:#f3f1fd}.ink{fill:#19172a}.muted{fill:#5d4a9b}}
+  @media(prefers-reduced-motion:no-preference){
+    .spin{animation:turn 36s linear infinite}
+    .pulse{animation:pulse 3s ease-in-out infinite alternate}
+    .flow{animation:flow 3s linear infinite}
+    .slide{animation:slide 5s ease-in-out infinite}
+    .grow{animation:grow 5s ease-in-out infinite}
+  }
+  @keyframes turn{to{transform:rotate(360deg)}}
+  @keyframes pulse{to{transform:scale(1.13)}}
+  @keyframes flow{to{stroke-dashoffset:-84}}
+  @keyframes slide{0%,100%{transform:translateX(135px)}25%,78%{transform:translateX(0)}}
+  @keyframes grow{0%,100%{transform:scaleX(.3)}45%,75%{transform:scaleX(1)}}
+</style>
+<rect width="620" height="515" rx="22" class="paper"/>
+<text x="42" y="61" font-size="29" class="muted" letter-spacing="2">RESEARCH   /   DRUG SAFETY</text><text x="39" y="151" font-size="79" class="ink" font-weight="bold" letter-spacing="-3">APIP</text><text x="43" y="211" font-size="36" class="ink" >Fictional case to PDF draft</text><g transform="translate(-505 244)"><path d="M610 129H984" stroke="#9883ec" stroke-width="5" stroke-dasharray="12 9" class="flow"/><g transform="translate(621 129)"><circle r="59" fill="#a899ff" opacity=".22" class="pulse"/><circle r="48" fill="#c6baff"/><text text-anchor="middle" y="7" fill="#101017" font-size="20">Intake</text></g><g transform="translate(797 129)"><circle r="59" fill="#a899ff" opacity=".22" class="pulse"/><circle r="48" fill="#ffed56"/><text text-anchor="middle" y="7" fill="#101017" font-size="20">Confirm</text></g><g transform="translate(973 129)"><circle r="59" fill="#a899ff" opacity=".22" class="pulse"/><circle r="48" fill="#c6baff"/><text text-anchor="middle" y="7" fill="#101017" font-size="20">Export</text></g>
+</g>
+</svg>

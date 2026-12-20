@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="515" viewBox="0 0 620 515" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif">
+<title>DOTS-007</title>
+<style>
+  text{font-weight:700}
+  .paper{fill:#101017}.ink{fill:#faf7ed}.muted{fill:#c6baff}
+  @media(prefers-color-scheme:light){.paper{fill:#f3f1fd}.ink{fill:#19172a}.muted{fill:#5d4a9b}}
+  @media(prefers-reduced-motion:no-preference){
+    .spin{animation:turn 36s linear infinite}
+    .pulse{animation:pulse 3s ease-in-out infinite alternate}
+    .flow{animation:flow 3s linear infinite}
+    .slide{animation:slide 5s ease-in-out infinite}
+    .grow{animation:grow 5s ease-in-out infinite}
+  }
+  @keyframes turn{to{transform:rotate(360deg)}}
+  @keyframes pulse{to{transform:scale(1.13)}}
+  @keyframes flow{to{stroke-dashoffset:-84}}
+  @keyframes slide{0%,100%{transform:translateX(135px)}25%,78%{transform:translateX(0)}}
+  @keyframes grow{0%,100%{transform:scaleX(.3)}45%,75%{transform:scaleX(1)}}
+</style>
+<rect width="620" height="515" rx="22" class="paper"/>
+<text x="42" y="61" font-size="29" class="muted" letter-spacing="2">PORTFOLIO   /   PUBLISHING</text><text x="39" y="151" font-size="79" class="ink" font-weight="bold" letter-spacing="-3">DOTS-007</text><text x="43" y="211" font-size="36" class="ink" >Designs Over The Space</text><g transform="translate(-505 244)"><g transform="translate(823 132)"><g class="spin"><circle transform="rotate(0)" cx="86" r="31" fill="#ffed56"/><circle transform="rotate(51.42857142857143)" cx="86" r="31" fill="#ff8866"/><circle transform="rotate(102.85714285714286)" cx="86" r="31" fill="#ff82b5"/><circle transform="rotate(154.28571428571428)" cx="86" r="31" fill="#ae99fe"/><circle transform="rotate(205.71428571428572)" cx="86" r="31" fill="#81b6ff"/><circle transform="rotate(257.14285714285717)" cx="86" r="31" fill="#68d6ae"/><circle transform="rotate(308.57142857142856)" cx="86" r="31" fill="#ffc479"/></g><circle fill="#ffed56" r="28"/><path d="M-10 10L10 -10H-7M10 -10V7" stroke="#101017" fill="none" stroke-width="4"/></g>
+</g>
+</svg>

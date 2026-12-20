@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="265" viewBox="0 0 1080 265" font-family="Arial,Helvetica,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="265" viewBox="0 0 1080 265" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif">
 <title>APIP</title>
 <style>
+  text{font-weight:700}
   .paper{fill:#101017}.ink{fill:#faf7ed}.muted{fill:#c6baff}
   @media(prefers-color-scheme:light){.paper{fill:#f3f1fd}.ink{fill:#19172a}.muted{fill:#5d4a9b}}
   @media(prefers-reduced-motion:no-preference){
@@ -17,5 +18,5 @@
   @keyframes grow{0%,100%{transform:scaleX(.3)}45%,75%{transform:scaleX(1)}}
 </style>
 <rect width="1080" height="265" rx="22" class="paper"/>
-<text x="42" y="61" font-size="21" class="muted" letter-spacing="3">RESEARCH   /   DRUG SAFETY</text><text x="39" y="151" font-size="72" class="ink" font-weight="bold" letter-spacing="-3">APIP</text><text x="43" y="211" font-size="27" class="ink" >From a fictional case to a reviewed draft</text><path d="M610 129H984" stroke="#9883ec" stroke-width="5" stroke-dasharray="12 9" class="flow"/><g transform="translate(621 129)"><circle r="59" fill="#a899ff" opacity=".22" class="pulse"/><circle r="48" fill="#c6baff"/><text text-anchor="middle" y="7" fill="#101017" font-size="20">Intake</text></g><g transform="translate(797 129)"><circle r="59" fill="#a899ff" opacity=".22" class="pulse"/><circle r="48" fill="#ffed56"/><text text-anchor="middle" y="7" fill="#101017" font-size="20">Confirm</text></g><g transform="translate(973 129)"><circle r="59" fill="#a899ff" opacity=".22" class="pulse"/><circle r="48" fill="#c6baff"/><text text-anchor="middle" y="7" fill="#101017" font-size="20">Export</text></g>
+<text x="42" y="61" font-size="26" class="muted" letter-spacing="2">RESEARCH   /   DRUG SAFETY</text><text x="39" y="151" font-size="79" class="ink" font-weight="bold" letter-spacing="-3">APIP</text><text x="43" y="211" font-size="32" class="ink" >Fictional case to PDF draft</text><path d="M610 129H984" stroke="#9883ec" stroke-width="5" stroke-dasharray="12 9" class="flow"/><g transform="translate(621 129)"><circle r="59" fill="#a899ff" opacity=".22" class="pulse"/><circle r="48" fill="#c6baff"/><text text-anchor="middle" y="7" fill="#101017" font-size="20">Intake</text></g><g transform="translate(797 129)"><circle r="59" fill="#a899ff" opacity=".22" class="pulse"/><circle r="48" fill="#ffed56"/><text text-anchor="middle" y="7" fill="#101017" font-size="20">Confirm</text></g><g transform="translate(973 129)"><circle r="59" fill="#a899ff" opacity=".22" class="pulse"/><circle r="48" fill="#c6baff"/><text text-anchor="middle" y="7" fill="#101017" font-size="20">Export</text></g>
 </svg>

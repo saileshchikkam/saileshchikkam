@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="183" height="46" viewBox="0 0 183 46">
+  <rect x="1" y="1" width="181" height="44" rx="22" fill="#191825" stroke="#8176ae"/>
+  <text x="18" y="29" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="18" font-weight="bold" fill="#faf7ed">OptiForge.AI</text>
+  <path d="M-5 5L5 -5M-4 -5H5V4" transform="translate(162 23)" stroke="#c6baff" stroke-width="2.5" fill="none"/>
+</svg>

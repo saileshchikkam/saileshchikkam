@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="515" viewBox="0 0 620 515" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif">
+<title>SideDock</title>
+<style>
+  text{font-weight:700}
+  .paper{fill:#101017}.ink{fill:#faf7ed}.muted{fill:#c6baff}
+  @media(prefers-color-scheme:light){.paper{fill:#f3f1fd}.ink{fill:#19172a}.muted{fill:#5d4a9b}}
+  @media(prefers-reduced-motion:no-preference){
+    .spin{animation:turn 36s linear infinite}
+    .pulse{animation:pulse 3s ease-in-out infinite alternate}
+    .flow{animation:flow 3s linear infinite}
+    .slide{animation:slide 5s ease-in-out infinite}
+    .grow{animation:grow 5s ease-in-out infinite}
+  }
+  @keyframes turn{to{transform:rotate(360deg)}}
+  @keyframes pulse{to{transform:scale(1.13)}}
+  @keyframes flow{to{stroke-dashoffset:-84}}
+  @keyframes slide{0%,100%{transform:translateX(135px)}25%,78%{transform:translateX(0)}}
+  @keyframes grow{0%,100%{transform:scaleX(.3)}45%,75%{transform:scaleX(1)}}
+</style>
+<rect width="620" height="515" rx="22" class="paper"/>
+<text x="42" y="61" font-size="29" class="muted" letter-spacing="2">WINDOWS   /   LOCAL FIRST</text><text x="39" y="151" font-size="79" class="ink" font-weight="bold" letter-spacing="-3">SideDock</text><text x="43" y="211" font-size="36" class="ink" >Clipboard, OCR &amp; dictation</text><g transform="translate(-505 244)"><rect x="624" y="25" width="410" height="215" rx="15" fill="#262335"/><g transform="translate(731 133)"><g transform="scale(.7)"><g class="spin" stroke="#9c88ec" stroke-width="1.6" fill="none"><ellipse rx="116" ry="52" transform="rotate(0)"/>
+<ellipse rx="116" ry="52" transform="rotate(11.25)"/>
+<ellipse rx="116" ry="52" transform="rotate(22.5)"/>
+<ellipse rx="116" ry="52" transform="rotate(33.75)"/>
+<ellipse rx="116" ry="52" transform="rotate(45)"/>
+<ellipse rx="116" ry="52" transform="rotate(56.25)"/>
+<ellipse rx="116" ry="52" transform="rotate(67.5)"/>
+<ellipse rx="116" ry="52" transform="rotate(78.75)"/>
+<ellipse rx="116" ry="52" transform="rotate(90)"/>
+<ellipse rx="116" ry="52" transform="rotate(101.25)"/>
+<ellipse rx="116" ry="52" transform="rotate(112.5)"/>
+<ellipse rx="116" ry="52" transform="rotate(123.75)"/>
+<ellipse rx="116" ry="52" transform="rotate(135)"/>
+<ellipse rx="116" ry="52" transform="rotate(146.25)"/>
+<ellipse rx="116" ry="52" transform="rotate(157.5)"/>
+<ellipse rx="116" ry="52" transform="rotate(168.75)"/></g></g></g><clipPath id="window"><rect x="625" y="26" width="408" height="213" rx="14"/></clipPath><g clip-path="url(#window)"><g class="slide"><rect x="827" y="25" width="207" height="215" fill="#171523"/><g transform="translate(841 41)"><rect width="180" height="53" rx="10" fill="#ffed56"/><text x="15" y="34" font-size="22" fill="#101017">Text OCR</text></g><g transform="translate(841 106)"><rect width="180" height="53" rx="10" fill="#c6baff"/><text x="15" y="34" font-size="22" fill="#101017">Voice note</text></g><g transform="translate(841 171)"><rect width="180" height="53" rx="10" fill="#c6baff"/><text x="15" y="34" font-size="22" fill="#101017">Quick-Paste</text></g></g></g>
+</g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="515" viewBox="0 0 620 515" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif">
+<title>OptiForge.AI</title>
+<style>
+  text{font-weight:700}
+  .paper{fill:#101017}.ink{fill:#faf7ed}.muted{fill:#c6baff}
+  @media(prefers-color-scheme:light){.paper{fill:#f3f1fd}.ink{fill:#19172a}.muted{fill:#5d4a9b}}
+  @media(prefers-reduced-motion:no-preference){
+    .spin{animation:turn 36s linear infinite}
+    .pulse{animation:pulse 3s ease-in-out infinite alternate}
+    .flow{animation:flow 3s linear infinite}
+    .slide{animation:slide 5s ease-in-out infinite}
+    .grow{animation:grow 5s ease-in-out infinite}
+  }
+  @keyframes turn{to{transform:rotate(360deg)}}
+  @keyframes pulse{to{transform:scale(1.13)}}
+  @keyframes flow{to{stroke-dashoffset:-84}}
+  @keyframes slide{0%,100%{transform:translateX(135px)}25%,78%{transform:translateX(0)}}
+  @keyframes grow{0%,100%{transform:scaleX(.3)}45%,75%{transform:scaleX(1)}}
+</style>
+<rect width="620" height="515" rx="22" class="paper"/>
+<text x="42" y="61" font-size="29" class="muted" letter-spacing="2">LLM ENGINEERING   /   CODE</text><text x="39" y="151" font-size="79" class="ink" font-weight="bold" letter-spacing="-3">OptiForge.AI</text><text x="43" y="211" font-size="36" class="ink" >Translate, test &amp; benchmark</text><g transform="translate(-505 244)"><rect x="595" y="36" width="442" height="193" rx="15" fill="#252337"/><g font-family="monospace" font-size="24" fill="#f9f6ee"><text x="625" y="83">sorted([5, 2, 2])</text><text x="625" y="129" fill="#ffed56">→ [2, 2, 5]</text></g><g transform="translate(625 158)"><rect width="368" height="11" rx="5" fill="#b5a4ff"/><rect class="grow" y="26" width="268" height="11" rx="5" fill="#ffed56"/></g>
+</g>
+</svg>
