@@ -26,8 +26,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=%23735ad1&color_dots=%23f1edfa,%23d3c5ff,%23ac93ef,%237158bb,%23443470
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23ffed56&color_dots=%23272433,%23534879,%238571c3,%23beaaff,%23ebdcff
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
@@ -39,3 +39,23 @@ jobs:
           commit_message: "chore: refresh contribution snake"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  portfolio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh public metrics, contributions and INK
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/orbit.py
+      - name: Publish updated portfolio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md docs/orbit/dashboard.svg docs/orbit/calendar.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh ORBIT public activity and writing"
+            git push origin HEAD:main
+          fi

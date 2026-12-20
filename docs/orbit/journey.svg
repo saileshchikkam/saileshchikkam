@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="220" viewBox="0 0 1080 220" font-family="Arial,Helvetica,sans-serif">
+<title>Learning path</title>
+<style>
+  .paper{fill:#101017}.ink{fill:#faf7ed}.muted{fill:#c6baff}
+  @media(prefers-color-scheme:light){.paper{fill:#f3f1fd}.ink{fill:#19172a}.muted{fill:#5d4a9b}}
+  @media(prefers-reduced-motion:no-preference){
+    .spin{animation:turn 36s linear infinite}
+    .pulse{animation:pulse 3s ease-in-out infinite alternate}
+    .flow{animation:flow 3s linear infinite}
+    .slide{animation:slide 5s ease-in-out infinite}
+    .grow{animation:grow 5s ease-in-out infinite}
+  }
+  @keyframes turn{to{transform:rotate(360deg)}}
+  @keyframes pulse{to{transform:scale(1.13)}}
+  @keyframes flow{to{stroke-dashoffset:-84}}
+  @keyframes slide{0%,100%{transform:translateX(135px)}25%,78%{transform:translateX(0)}}
+  @keyframes grow{0%,100%{transform:scaleX(.3)}45%,75%{transform:scaleX(1)}}
+</style>
+<rect width="1080" height="220" rx="22" class="paper"/>
+<path d="M90 107H990" stroke="#9884ed" stroke-width="4" stroke-dasharray="12 9" class="flow"/><g transform="translate(90 107)"><circle r="17" fill="#aa97ff"/><circle r="8" fill="#191727"/><text x="0" y="-43" font-size="27" class="ink" text-anchor="middle">Python</text></g><g transform="translate(270 107)"><circle r="17" fill="#aa97ff"/><circle r="8" fill="#191727"/><text x="0" y="66" font-size="27" class="ink" text-anchor="middle">Java DSA</text></g><g transform="translate(450 107)"><circle r="17" fill="#aa97ff"/><circle r="8" fill="#191727"/><text x="0" y="-43" font-size="27" class="ink" text-anchor="middle">ML</text></g><g transform="translate(630 107)"><circle r="17" fill="#aa97ff"/><circle r="8" fill="#191727"/><text x="0" y="66" font-size="27" class="ink" text-anchor="middle">Vision</text></g><g transform="translate(810 107)"><circle r="17" fill="#aa97ff"/><circle r="8" fill="#191727"/><text x="0" y="-43" font-size="27" class="ink" text-anchor="middle">LLMs</text></g><g transform="translate(990 107)"><circle r="17" fill="#aa97ff"/><circle r="8" fill="#191727"/><text x="0" y="66" font-size="27" class="ink" text-anchor="middle">Agents</text></g><g transform="translate(990 107)"><circle fill="#ffed56" r="28"/><path d="M-10 10L10 -10H-7M10 -10V7" stroke="#101017" fill="none" stroke-width="4"/></g>
+</svg>

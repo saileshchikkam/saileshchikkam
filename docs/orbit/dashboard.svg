@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 249" width="1080" height="249" font-family="Arial, sans-serif">
+<rect width="1080" height="249" rx="22" fill="#101017"/>
+<text x="35" y="44" fill="#c6baff" font-size="21">PUBLIC REPOSITORIES  /  FORKS EXCLUDED</text>
+<text x="916" y="44" fill="#c6baff" font-size="21">2026-12-20</text>
+<text x="35" y="122" fill="#ffed56" font-size="54">32</text>
+<text x="35" y="160" fill="#faf7ed" font-size="25">Public originals</text>
+<text x="298" y="122" fill="#ffed56" font-size="54">10</text>
+<text x="298" y="160" fill="#faf7ed" font-size="25">Stars</text>
+<text x="561" y="122" fill="#ffed56" font-size="54">33</text>
+<text x="561" y="160" fill="#faf7ed" font-size="25">SideDock EXEs</text>
+<text x="824" y="122" fill="#ffed56" font-size="54">v1.0.2</text>
+<text x="824" y="160" fill="#faf7ed" font-size="25">Latest release</text>
+<text x="35" y="219" fill="#c6baff" font-size="24">Primary languages   /   Python  16    TypeScript  6    Jupyter Notebook  5    Java  2</text>
+</svg>
