@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="-40 -40 80 80">
+  <circle r="39" fill="#101017"/>
+  <g fill="none" stroke="#b2a2ff" stroke-width="1.6" transform="rotate(55)">
+    <ellipse rx="32" ry="17" transform="rotate(0)"/>
+    <ellipse rx="32" ry="17" transform="rotate(18)"/>
+    <ellipse rx="32" ry="17" transform="rotate(36)"/>
+    <ellipse rx="32" ry="17" transform="rotate(54)"/>
+    <ellipse rx="32" ry="17" transform="rotate(72)"/>
+    <ellipse rx="32" ry="17" transform="rotate(90)"/>
+    <ellipse rx="32" ry="17" transform="rotate(108)"/>
+    <ellipse rx="32" ry="17" transform="rotate(126)"/>
+    <ellipse rx="32" ry="17" transform="rotate(144)"/>
+    <ellipse rx="32" ry="17" transform="rotate(162)"/>
+  </g>
+  <circle r="10" fill="#ffed56"/>
+  <path d="M-4 4L4 -4M-3 -4H4V3" stroke="#101017" stroke-width="2" fill="none"/>
+</svg>

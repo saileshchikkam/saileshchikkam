@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="40" viewBox="0 0 136 40">
+  <rect x=".5" y=".5" width="135" height="39" rx="20" fill="#ffed56" stroke="#e8d331"/>
+  <text x="17" y="25.5" font-family="Arial, sans-serif" font-weight="bold" font-size="15" fill="#101017">DOTS-007</text>
+  <path d="M-5 5L5 -5M-4 -5H5V4" transform="translate(115 20)" stroke="#101017" stroke-width="2" fill="none"/>
+</svg>
