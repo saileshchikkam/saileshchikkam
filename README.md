@@ -113,65 +113,45 @@ Local Ollama or an API model generates a candidate. OptiForge compiles or runs i
 <a name="live-applications"></a>
 <h2><img src="./docs/orbit/live-applications.svg" width="40" height="40" align="absmiddle" alt="" /> &nbsp;Live applications</h2>
 
-### Research and productivity
+Select a card to launch the app.
 
-**[DOTS-007](https://dots-007.vercel.app/)** &nbsp;·&nbsp; [Overview](./docs/dots-007.md)  
-Browse engineering projects, notebooks and writing.
+<p align="center">
+<a href="https://dots-007.vercel.app/"><img src="./docs/orbit/gallery/dots.svg" width="410" alt="DOTS-007 — Explore projects and essays" /></a>
+<a href="https://ai-research-paper-accelerator.vercel.app/"><img src="./docs/orbit/gallery/paper.svg" width="410" alt="ResearchMind AI — Turn a PDF into study notes" /></a>
+<a href="https://signal-ai-seven.vercel.app/"><img src="./docs/orbit/gallery/signal.svg" width="410" alt="Signal — Trace decisions to a transcript" /></a>
+<a href="https://ai-project-review-board.vercel.app/"><img src="./docs/orbit/gallery/board.svg" width="410" alt="AI Project Review Board — Get three critiques of an idea" /></a>
+<a href="https://vision-lens-ai.vercel.app/"><img src="./docs/orbit/gallery/vision.svg" width="410" alt="VisionLens AI — Inspect pixels and classify images" /></a>
+<a href="https://moderation-lab-eight.vercel.app/"><img src="./docs/orbit/gallery/moderation.svg" width="410" alt="Moderation Lab — Review flagged text" /></a>
+<a href="https://saileshchikkam.github.io/AI-Pharmacovigilance-Chatbot/"><img src="./docs/orbit/gallery/pv.svg" width="410" alt="PV Assistant — Practise a fictional safety report" /></a>
+<a href="https://my-habit-traker-rho.vercel.app/"><img src="./docs/orbit/gallery/ascend.svg" width="410" alt="Ascend Habit Tracker — Track habits and focus sessions" /></a>
+<a href="https://optiforge-ai.onrender.com/"><img src="./docs/orbit/gallery/forge.svg" width="410" alt="OptiForge.AI — Test and benchmark a rewrite" /></a>
+<a href="https://xebia-lms-project.vercel.app/"><img src="./docs/orbit/gallery/lms.svg" width="410" alt="Xebia LMS — Explore courses and lessons" /></a>
+</p>
 
-**[ResearchMind AI](https://ai-research-paper-accelerator.vercel.app/)** &nbsp;·&nbsp; [Source](https://github.com/saileshchikkam/AI_Research_Paper_Accelerator)  
-Study a paper with PDF analysis and revision tools.
+**Project links** · [DOTS-007 overview](./docs/dots-007.md)
 
-**[Signal](https://signal-ai-seven.vercel.app/)** &nbsp;·&nbsp; [Source](https://github.com/saileshchikkam/signal-ai)  
-Transcribe a meeting and check each action against the source.
-
-<details>
-<summary><strong>AI review, computer vision and moderation</strong></summary>
-
-**[AI Project Review Board](https://ai-project-review-board.vercel.app/)** &nbsp;·&nbsp; [Source](https://github.com/saileshchikkam/AI_Project_Review_Board)  
-Compare three reviewers’ critiques of a project proposal.
-
-**[VisionLens AI](https://vision-lens-ai.vercel.app/)** &nbsp;·&nbsp; [Source](https://github.com/saileshchikkam/VisionLensAi)  
-Inspect image statistics and try on-device classification.
-
-**[Moderation Lab](https://moderation-lab-eight.vercel.app/)** &nbsp;·&nbsp; [Source](https://github.com/saileshchikkam/SaaS-base-Hate-Speech-detection-Egine)  
-Explore where a text classifier needs human review.
-
-</details>
-
-<details>
-<summary><strong>Drug safety, habits, developer tools and education</strong></summary>
-
-**[PV Assistant](https://saileshchikkam.github.io/AI-Pharmacovigilance-Chatbot/)** &nbsp;·&nbsp; [Source](https://github.com/saileshchikkam/AI-Pharmacovigilance-Chatbot)  
-Practise a fictional adverse drug reaction report.
-
-**[Ascend Habit Tracker](https://my-habit-traker-rho.vercel.app/)** &nbsp;·&nbsp; [Source](https://github.com/saileshchikkam/ascend-habit-tracker)  
-Track habits, focus sessions and journal entries.
-
-**[OptiForge.AI](https://optiforge-ai.onrender.com/)** &nbsp;·&nbsp; [Source](https://github.com/saileshchikkam/OptiForge.Ai)  
-Compare a code rewrite with its original output and runtime.
-
-**[Xebia LMS](https://xebia-lms-project.vercel.app/)** &nbsp;·&nbsp; [Source](https://github.com/saileshchikkam/Xebia-LMS-project)  
-Explore a course management workspace.
-
-</details>
+**Source code** · [ResearchMind AI](https://github.com/saileshchikkam/AI_Research_Paper_Accelerator) · [Signal](https://github.com/saileshchikkam/signal-ai) · [AI Project Review Board](https://github.com/saileshchikkam/AI_Project_Review_Board) · [VisionLens AI](https://github.com/saileshchikkam/VisionLensAi) · [Moderation Lab](https://github.com/saileshchikkam/SaaS-base-Hate-Speech-detection-Egine)  
+[PV Assistant](https://github.com/saileshchikkam/AI-Pharmacovigilance-Chatbot) · [Ascend Habit Tracker](https://github.com/saileshchikkam/ascend-habit-tracker) · [OptiForge.AI](https://github.com/saileshchikkam/OptiForge.Ai) · [Xebia LMS](https://github.com/saileshchikkam/Xebia-LMS-project)
 
 <a name="evaluation"></a>
 
-### How I evaluate a model
+### Why flagged text needs a second look
 
-**Moderation Lab** reached **92.46% accuracy** on 5,847 held-out examples. Precision for the hate class was **45.73%**. Fewer than half the items it flagged as hate belonged to that class, so I designed the demo around human review.
+[![Moderation Lab on 5,847 held-out examples. Overall accuracy 92.46%, hate-class precision 45.73%.](./docs/orbit/gallery/evaluation.svg)](https://github.com/saileshchikkam/SaaS-base-Hate-Speech-detection-Egine#measured-evaluation)
 
-**[See the evaluation and class breakdown](https://github.com/saileshchikkam/SaaS-base-Hate-Speech-detection-Egine#measured-evaluation)**
+Fewer than half the examples flagged as hate belonged to that class. That’s why I built a human review step into [Moderation Lab](https://moderation-lab-eight.vercel.app/). [See the class breakdown](https://github.com/saileshchikkam/SaaS-base-Hate-Speech-detection-Egine#measured-evaluation).
 
 <a name="active-development"></a>
 <h2><img src="./docs/orbit/active-development.svg" width="40" height="40" align="absmiddle" alt="" /> &nbsp;In development</h2>
 
-**[COUNTER-037 Billing Studio](https://github.com/saileshchikkam/COUNTER-037)** brings offline GST billing, PDF previews and backup recovery to Windows. [Review the V0.6 acceptance audit](https://github.com/saileshchikkam/COUNTER-037/blob/main/docs/audits/V0.6-ACCEPTANCE-AUDIT.md).
+<p align="center">
+<a href="https://github.com/saileshchikkam/COUNTER-037"><img src="./docs/orbit/gallery/billing.svg" width="410" alt="COUNTER-037 · V0.6 — GST invoices · PDF · Backup recovery" /></a>
+<a href="https://github.com/saileshchikkam/Agentic_PharmaCo_Intelligence_Platform_APIP"><img src="./docs/orbit/gallery/apip.svg" width="410" alt="APIP · MedAssist — Confirm symptoms in fictional cases" /></a>
+</p>
 
-**[APIP](https://github.com/saileshchikkam/Agentic_PharmaCo_Intelligence_Platform_APIP)** explores how a user can confirm symptom evidence before saving a fictional case.
+[Billing Studio acceptance audit](https://github.com/saileshchikkam/COUNTER-037/blob/main/docs/audits/V0.6-ACCEPTANCE-AUDIT.md) · [APIP research evidence](https://github.com/saileshchikkam/Agentic_PharmaCo_Intelligence_Platform_APIP#research-and-verification-evidence)
 
-<details>
-<summary><strong>Recent pushes across selected repositories</strong></summary>
+### Recent pushes
 
 <!-- pushes -->
 
@@ -181,8 +161,6 @@ Explore a course management workspace.
 - **[DSA_Quick_Prep](https://github.com/saileshchikkam/DSA_Quick_Prep/commits/main)** · 2026-12-04
 
 <!-- /pushes -->
-
-</details>
 
 <a name="technical-expertise"></a>
 <h2><img src="./docs/orbit/technical-expertise.svg" width="40" height="40" align="absmiddle" alt="" /> &nbsp;Technical expertise</h2>

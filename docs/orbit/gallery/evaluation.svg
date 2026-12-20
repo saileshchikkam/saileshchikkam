@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="210" viewBox="0 0 760 210" font-family="Arial,sans-serif" font-weight="bold">
+<rect width="760" height="210" rx="20" fill="#24292e"/>
+<text x="30" y="44" font-size="25" fill="#fff">Moderation Lab</text>
+<text x="730" y="44" text-anchor="end" font-size="22" fill="#d5dcdf">5,847 held-out examples</text>
+<g transform="translate(30 95)"><text y="8" fill="#fafbfc" font-size="23">Overall accuracy</text><rect x="240" y="-11" width="340" height="22" rx="8" fill="#48545b"/><rect x="240" y="-11" width="314.364" height="22" rx="8" fill="#62d981"/><text x="700" y="9" text-anchor="end" fill="white" font-size="27">92.46%</text></g>
+<g transform="translate(30 157)"><text y="8" fill="#fafbfc" font-size="23">Hate-class precision</text><rect x="240" y="-11" width="340" height="22" rx="8" fill="#48545b"/><rect x="240" y="-11" width="155.482" height="22" rx="8" fill="#b7ccc1"/><text x="700" y="9" text-anchor="end" fill="white" font-size="27">45.73%</text></g>
+</svg>

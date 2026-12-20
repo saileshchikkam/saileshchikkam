@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="116" viewBox="0 0 420 116" font-family="Arial, sans-serif">
+<title>APIP · MedAssist</title>
+<style>
+  .panel{fill:#fafbfc;stroke:#c9d2d6}.title{fill:#24292e}.hint{fill:#46535b}
+  @media(prefers-color-scheme:dark){.panel{fill:#252b30;stroke:#4f5a62}.title{fill:white}.hint{fill:#ced7dc}}
+  @media(prefers-reduced-motion:no-preference){.ring{animation:turn 18s linear infinite}}
+  @keyframes turn{to{transform:rotate(360deg)}}
+</style>
+<rect class="panel" x="4" y="5" width="412" height="105" rx="16"/>
+<g transform="translate(53 57)">
+  <circle r="33" fill="#18241f"/>
+  <circle class="ring" r="33" fill="none" stroke="#32bb64" stroke-width="2" stroke-dasharray="54 154"/>
+  <g color="#76e7a0" stroke="currentColor" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"><path d="M-22 0H-12L-5 -17L4 17L11 0H22"/></g>
+</g>
+<text class="title" x="102" y="49" font-weight="bold" font-size="23">APIP · MedAssist</text>
+<text class="hint" x="102" y="77" font-size="17">Confirm symptoms in fictional cases</text>
+<path d="M379 44L392 31H380M392 31V43" fill="none" stroke="#249b50" stroke-width="2.5"/>
+</svg>
