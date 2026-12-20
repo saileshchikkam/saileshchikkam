@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="395" viewBox="0 0 1200 395" role="img">
+  <title>Sailesh Chikkam</title>
+  <defs>
+    <linearGradient id="ink"><stop stop-color="#56efce"/><stop offset=".5" stop-color="#45bfff"/><stop offset="1" stop-color="#ac99ff"/></linearGradient>
+    <clipPath id="reveal"><rect class="type" x="58" y="84" width="960" height="134"/></clipPath>
+  </defs>
+  <rect width="1200" height="395" rx="24" fill="#071622"/>
+  <g fill="none" stroke="url(#ink)" stroke-width="1.4" opacity=".8" class="wave" transform="translate(0 32)">
+    <path d="M-30 290 C200 185 310 490 550 309 S850 168 1030 295 S1290 334 1320 280"/>
+    <path d="M-30 293 C200 194 310 484 550 312 S850 180 1030 292 S1290 340 1320 280"/>
+    <path d="M-30 295 C200 200 310 480 550 314 S850 188 1030 290 S1290 344 1320 280"/>
+    <path d="M-30 298 C200 209 310 474 550 317 S850 200 1030 287 S1290 350 1320 280"/>
+    <path d="M-30 301 C200 218 310 468 550 320 S850 212 1030 284 S1290 356 1320 280"/>
+    <path d="M-30 304 C200 227 310 462 550 323 S850 224 1030 281 S1290 362 1320 280"/>
+    <path d="M-30 306 C200 233 310 458 550 325 S850 232 1030 279 S1290 366 1320 280"/>
+    <path d="M-30 309 C200 242 310 452 550 328 S850 244 1030 276 S1290 372 1320 280"/>
+    <path d="M-30 312 C200 251 310 446 550 331 S850 256 1030 273 S1290 378 1320 280"/>
+    <path d="M-30 315 C200 260 310 440 550 334 S850 268 1030 270 S1290 384 1320 280"/>
+    <path d="M-30 317 C200 266 310 436 550 336 S850 276 1030 268 S1290 388 1320 280"/>
+    <path d="M-30 320 C200 275 310 430 550 339 S850 288 1030 265 S1290 394 1320 280"/>
+    <path d="M-30 323 C200 284 310 424 550 342 S850 300 1030 262 S1290 400 1320 280"/>
+    <path d="M-30 325 C200 290 310 420 550 344 S850 308 1030 260 S1290 404 1320 280"/>
+    <path d="M-30 328 C200 299 310 414 550 347 S850 320 1030 257 S1290 410 1320 280"/>
+    <path d="M-30 331 C200 308 310 408 550 350 S850 332 1030 254 S1290 416 1320 280"/>
+    <path d="M-30 334 C200 317 310 402 550 353 S850 344 1030 251 S1290 422 1320 280"/>
+    <path d="M-30 336 C200 323 310 398 550 355 S850 352 1030 249 S1290 426 1320 280"/>
+    <path d="M-30 339 C200 332 310 392 550 358 S850 364 1030 246 S1290 432 1320 280"/>
+    <path d="M-30 342 C200 341 310 386 550 361 S850 376 1030 243 S1290 438 1320 280"/>
+    <path d="M-30 345 C200 350 310 380 550 364 S850 388 1030 240 S1290 444 1320 280"/>
+    <path d="M-30 347 C200 356 310 376 550 366 S850 396 1030 238 S1290 448 1320 280"/>
+    <path d="M-30 350 C200 365 310 370 550 369 S850 408 1030 235 S1290 454 1320 280"/>
+    <path d="M-30 353 C200 374 310 364 550 372 S850 420 1030 232 S1290 460 1320 280"/>
+    <path d="M-30 355 C200 380 310 360 550 374 S850 428 1030 230 S1290 464 1320 280"/>
+    <path d="M-30 358 C200 389 310 354 550 377 S850 440 1030 227 S1290 470 1320 280"/>
+    <path d="M-30 361 C200 398 310 348 550 380 S850 452 1030 224 S1290 476 1320 280"/>
+    <path d="M-30 364 C200 407 310 342 550 383 S850 464 1030 221 S1290 482 1320 280"/>
+    <path d="M-30 366 C200 413 310 338 550 385 S850 472 1030 219 S1290 486 1320 280"/>
+    <path d="M-30 369 C200 422 310 332 550 388 S850 484 1030 216 S1290 492 1320 280"/>
+    <path d="M-30 372 C200 431 310 326 550 391 S850 496 1030 213 S1290 498 1320 280"/>
+    <path d="M-30 375 C200 440 310 320 550 394 S850 508 1030 210 S1290 504 1320 280"/>
+    <path d="M-30 377 C200 446 310 316 550 396 S850 516 1030 208 S1290 508 1320 280"/>
+    <path d="M-30 380 C200 455 310 310 550 399 S850 528 1030 205 S1290 514 1320 280"/>
+  </g>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .type { animation: type 2s steps(15,end) both }
+      .cursor { animation: move 2s steps(15,end) both, blink .85s step-end 5 }
+      .wave { animation: drift 9s ease-in-out infinite alternate }
+    }
+    @keyframes type { from { width: 0px } to { width: 960px } }
+    @keyframes move { from { transform:translateX(-960px) } to { transform:translateX(0) } }
+    @keyframes blink { 50% { opacity:0 } }
+    @keyframes drift { from { transform: translate(0,32px) } to { transform: translate(-18px,41px) } }
+  </style>
+  <g font-family="monospace" fill="#65efd2">
+    <text x="60" y="65" font-size="25" letter-spacing="3">AI / ML ENGINEERING</text>
+    <text x="1140" y="65" text-anchor="end" font-size="25" fill="#b6d0de">INDIA</text>
+    <text x="58" y="187" textLength="960" lengthAdjust="spacingAndGlyphs" font-size="106" font-weight="bold" fill="#f4fafb" clip-path="url(#reveal)">Sailesh Chikkam</text>
+    <rect class="cursor" x="1020" y="103" width="9" height="94" fill="#65efd2"/>
+  </g>
+</svg>
