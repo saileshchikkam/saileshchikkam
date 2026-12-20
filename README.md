@@ -5,15 +5,11 @@
 <p align="center"><img src="./docs/images/profile-frame.svg" width="100%" alt="" /></p>
 
 <div align="center">
+<a name="top"></a>
 
-<h3><code>SAILESH CHIKKAM</code></h3>
+<p><a href="https://dots-007.vercel.app/"><img src="./docs/images/sailesh-orbit.svg" width="100%" alt="Sailesh Chikkam · AI and machine learning · handwritten signature and rotating orbital artwork" /></a></p>
 
-<p><strong>AI / ML Developer &nbsp;·&nbsp; LLM Engineering &nbsp;·&nbsp; Agentic AI</strong></p>
-
-<p>Building practical AI applications, local-first tools, and DOTS-007.</p>
-
-<!-- Compact animated handwritten signature -->
-<p><img src="./sailesh-ch-d-signature-v6.svg" width="100%" alt="sailesh_ch_d writes itself as a lowercase handwritten signature" /></p>
+<p><strong>I build tools that run on your own machine.</strong><br>Dictate a note on Windows, transcribe a meeting in your browser, or compare a code rewrite against the original.</p>
 
 <p>
 <a href="https://www.linkedin.com/in/sailesh-chikkam-ba58952ab/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
@@ -22,18 +18,12 @@
 <a href="https://optiforge-ai.onrender.com"><img src="https://img.shields.io/badge/OptiForge.AI-Try_It-334155?style=for-the-badge&logo=render&logoColor=white" alt="Try OptiForge AI" /></a>
 <a href="https://github.com/saileshchikkam/SideDock/releases/download/v1.0.2/SideDock-Setup-1.0.2.exe"><img src="https://img.shields.io/badge/SideDock-Install_for_Windows-30343A?style=for-the-badge&logo=windows&logoColor=white" alt="Download official SideDock setup EXE directly" /></a>
 </p>
-<p><strong>Explore my work</strong> &nbsp;·&nbsp; <a href="#dots-007">DOTS-007</a> &nbsp;·&nbsp; <a href="https://ai-research-paper-accelerator.vercel.app/">ResearchMind AI</a> &nbsp;·&nbsp; <a href="https://signal-ai-seven.vercel.app/">Signal</a> &nbsp;·&nbsp; <a href="https://github.com/saileshchikkam/SideDock">SideDock for Windows</a> &nbsp;·&nbsp; <a href="#live-applications">All live apps</a> &nbsp;·&nbsp; <a href="#project-directory">Project directory</a></p>
+<p><a href="#dots-007">DOTS-007</a> &nbsp; / &nbsp; <a href="#sidedock">SideDock</a> &nbsp; / &nbsp; <a href="#live-applications">Live apps</a> &nbsp; / &nbsp; <a href="#active-development">In development</a> &nbsp; / &nbsp; <a href="#github-analytics">Activity</a></p>
 <img src="https://komarev.com/ghpvc/?username=saileshchikkam&label=PROFILE%20VIEWS&color=64748b&style=flat-square" alt="Profile views" />
 
 </div>
 
----
-
-## About Me
-
-I'm a Computer Science undergraduate specializing in **Artificial Intelligence and Machine Learning** at Takshashila University, India (class of 2027). I build AI applications, developer tools, and experiments in retrieval and agentic systems.
-
----
+I'm studying **Computer Science (AI & ML)** at Takshashila University in India, class of 2027. I write about what I learn in [INK](https://dots-007.vercel.app/ink.html) and share working examples in the [Learning Lab](https://dots-007.vercel.app/learning-lab.html).
 
 ## Featured Projects
 
@@ -49,7 +39,7 @@ I'm a Computer Science undergraduate specializing in **Artificial Intelligence a
 
 [Work](https://dots-007.vercel.app/work.html) · [Learning Lab](https://dots-007.vercel.app/learning-lab.html) · [Workbench](https://dots-007.vercel.app/workbench.html) · [INK](https://dots-007.vercel.app/ink.html) · [DOTS-007 overview](./docs/dots-007.md)
 
-### Featured Windows app: SideDock
+### SideDock
 
 <p align="center">
   <a href="https://github.com/saileshchikkam/SideDock">
@@ -64,14 +54,17 @@ I'm a Computer Science undergraduate specializing in **Artificial Intelligence a
   <a href="https://github.com/saileshchikkam/SideDock/releases/download/v1.0.2/SideDock-Setup-1.0.2.exe"><img src="https://img.shields.io/badge/INSTALL%20SIDEDOCK-Download%20Windows%20EXE-2563EB?style=for-the-badge&logo=windows&logoColor=white" width="460" alt="Install SideDock here — download the Windows setup EXE directly" /></a>
 </p>
 
-**SideDock — Everything you copy. One edge away.** A minimal, auto-hiding Windows side panel I built to keep everyday work moving without constantly switching windows.
+I built **SideDock** to keep a command, screenshot, or half-written note within reach while switching between windows. Hover at the edge of the screen to open it.
 
-- **Clipboard workspace:** Save and search copied text, links, screenshots and files; favorite or drag them where you need.
-- **Local screenshot OCR:** Select a region, recognize English text offline and review it in the dock.
-- **Notes + Quick-Paste:** Write notes inside SideDock, reuse saved cards and access recent items with shortcuts.
-- **Stay out of the way:** Left/right edge docking, dark themes, Windows tray controls and automatic startup after sign-in.
+<details>
+<summary><strong>Inside v1.0.2</strong> · Voice notes, screenshot OCR, and Quick-Paste</summary>
 
-**Latest v1.0.2 refresh.** Edit saved notes in place, dictate English notes offline with bundled Whisper.cpp, and benefit from improved startup, history restoration, and desktop recovery.
+- **Dictate a note** in English with bundled Whisper.cpp. The audio stays in memory on your PC.
+- **Copy text from a screenshot** with offline Tesseract OCR, then review it before pasting.
+- **Reuse a clipboard card** with Quick-Paste, or drag a saved file into another app.
+- **Resume a draft** after the dock collapses. Saved notes can be edited in place.
+
+</details>
 
 [Download the Windows installer](https://github.com/saileshchikkam/SideDock/releases/download/v1.0.2/SideDock-Setup-1.0.2.exe) · [v1.0.2 release notes and checksum](https://github.com/saileshchikkam/SideDock/releases/tag/v1.0.2) · [Installation guide for the unsigned installer](https://github.com/saileshchikkam/SideDock/blob/main/docs/INSTALLATION.md)
 
@@ -81,17 +74,25 @@ I'm a Computer Science undergraduate specializing in **Artificial Intelligence a
   Portfolio, engineering deep dives, Learning Lab, community Workbench, and INK  
   <sub>HTML · CSS · JavaScript · Vercel</sub>
 
+<details>
+<summary><strong>Research and meetings</strong> &nbsp;·&nbsp; ResearchMind AI, Signal, AI Project Review Board</summary>
+
 - **[ResearchMind AI](https://github.com/saileshchikkam/AI_Research_Paper_Accelerator)** · [Open app](https://ai-research-paper-accelerator.vercel.app/)  
   Research workspace, PDF analysis and study tools  
   <sub>React · TypeScript · Gemini</sub>
 
 - **[Signal](https://github.com/saileshchikkam/signal-ai)** · [Open app](https://signal-ai-seven.vercel.app/)  
-  Meeting transcription and structured briefs; optional browser-based AI  
+  Meeting transcription and structured briefs, with optional browser-based AI  
   <sub>Whisper · Qwen · Transformers.js</sub>
 
 - **[AI Project Review Board](https://github.com/saileshchikkam/AI_Project_Review_Board)** · [Open app](https://ai-project-review-board.vercel.app/)  
   Three reviewer personas and a chair report; shared browser model or local Ollama models  
   <sub>Qwen · Transformers.js · Ollama · Python</sub>
+
+</details>
+
+<details>
+<summary><strong>Computer vision and applied ML</strong> &nbsp;·&nbsp; VisionLens AI, Moderation Lab, PV Assistant</summary>
 
 - **[VisionLens AI](https://github.com/saileshchikkam/VisionLensAi)** · [Open app](https://vision-lens-ai.vercel.app/)  
   Image metrics, interactive CV tools and on-device image classification  
@@ -105,6 +106,11 @@ I'm a Computer Science undergraduate specializing in **Artificial Intelligence a
   Educational ADR reporting demo; optional local Ollama integration  
   <sub>Python · Ollama · JavaScript</sub>
 
+</details>
+
+<details>
+<summary><strong>Developer tools and productivity</strong> &nbsp;·&nbsp; Ascend Habit Tracker, OptiForge.AI, Xebia LMS</summary>
+
 - **[Ascend Habit Tracker](https://github.com/saileshchikkam/ascend-habit-tracker)** · [Open app](https://my-habit-traker-rho.vercel.app/)  
   Habits, streaks, XP, focus timer and journal; device mode  
   <sub>React · TypeScript · Firebase</sub>
@@ -117,6 +123,8 @@ I'm a Computer Science undergraduate specializing in **Artificial Intelligence a
   Learning management platform project  
   <sub>TypeScript</sub>
 
+</details>
+
 > Signal, Review Board, and VisionLens download model weights for optional browser AI. Ascend supports device-local use. PV Assistant is an educational reporting demo, and Moderation Lab is a research tool for human review.
 
 ### Active development
@@ -124,7 +132,9 @@ I'm a Computer Science undergraduate specializing in **Artificial Intelligence a
 - **[APIP · Agentic Pharma Co-intelligence Platform](https://github.com/saileshchikkam/Agentic_PharmaCo_Intelligence_Platform_APIP)** — Pharmacovigilance research prototype with guided fictional ADR reporting, draft revisions, and PDF export. MedAssist remains a development-only research stream.
 - **[COUNTER-037 Billing Studio](https://github.com/saileshchikkam/COUNTER-037)** — Windows-first, offline GST billing test workspace. V0.6 covers draft invoices, PDF preview and archiving, local catalogs, and backup and restore.
 
-## Project Directory
+<details>
+<summary><strong>Project directory</strong> · Research, notebooks, and Java practice</summary>
+
 
 ### AI & ML research / engineering
 
@@ -140,6 +150,8 @@ I'm a Computer Science undergraduate specializing in **Artificial Intelligence a
 <p align="center"><a href="https://github.com/saileshchikkam?tab=repositories"><strong>Explore all public repositories →</strong></a></p>
 
 ---
+
+</details>
 
 ## Technical Expertise
 
@@ -181,7 +193,7 @@ I'm a Computer Science undergraduate specializing in **Artificial Intelligence a
 
 ---
 
-## 🐍 Contribution Snake
+### Contribution Snake
 
 <div align="center">
 
@@ -200,13 +212,14 @@ I'm a Computer Science undergraduate specializing in **Artificial Intelligence a
 
 <div align="center">
 
-<p><strong>Have an AI project, collaboration, or opportunity in mind?</strong><br>Let's talk about practical AI, developer tools, and ideas worth building.</p>
+<p>Have an idea for a tool? <a href="https://dots-007.vercel.app/workbench.html"><strong>Share it on Workbench</strong></a> or message me on LinkedIn.</p>
 
 <p>
 <a href="https://www.linkedin.com/in/sailesh-chikkam-ba58952ab/"><img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Message me on LinkedIn" /></a>
 <a href="https://github.com/saileshchikkam"><img src="https://img.shields.io/badge/GitHub-Follow_My_Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow my work on GitHub" /></a>
 </p>
 
+<p><a href="#top">Back to top ↑</a></p>
 </div>
 
 <p align="center"><img src="./docs/images/profile-frame.svg" width="100%" alt="" /></p>
