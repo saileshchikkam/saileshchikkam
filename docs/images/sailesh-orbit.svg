@@ -8,56 +8,56 @@
   @media (prefers-reduced-motion: reduce) { .orbit { animation: none } }
 </style>
 <defs>
-  <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#363247"/></pattern>
+  <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#5264ff"/></pattern>
 </defs>
-<rect width="1200" height="450" rx="22" fill="#101017"/>
+<rect width="1200" height="450" rx="22" fill="#283bf0" stroke="#7787ff" stroke-width="3"/>
 <rect x="695" y="12" width="485" height="425" fill="url(#grid)"/>
 <g transform="translate(940 225)">
   <g class="orbit" fill="none" stroke-width="1.7">
-    <ellipse rx="167" ry="76" transform="rotate(0)" stroke="#ffed56" opacity="1"/>
-    <ellipse rx="167" ry="76" transform="rotate(5.625)" stroke="#a899ff" opacity="0.56"/>
-    <ellipse rx="167" ry="76" transform="rotate(11.25)" stroke="#a899ff" opacity="0.56"/>
-    <ellipse rx="167" ry="76" transform="rotate(16.875)" stroke="#a899ff" opacity="0.56"/>
-    <ellipse rx="167" ry="76" transform="rotate(22.5)" stroke="#a899ff" opacity="0.56"/>
-    <ellipse rx="167" ry="76" transform="rotate(28.125)" stroke="#a899ff" opacity="0.56"/>
-    <ellipse rx="167" ry="76" transform="rotate(33.75)" stroke="#a899ff" opacity="0.56"/>
-    <ellipse rx="167" ry="76" transform="rotate(39.375)" stroke="#a899ff" opacity="0.56"/>
-    <ellipse rx="167" ry="76" transform="rotate(45)" stroke="#ffed56" opacity="1"/>
-    <ellipse rx="167" ry="76" transform="rotate(50.625)" stroke="#a899ff" opacity="0.56"/>
-    <ellipse rx="167" ry="76" transform="rotate(56.25)" stroke="#a899ff" opacity="0.56"/>
-    <ellipse rx="167" ry="76" transform="rotate(61.875)" stroke="#a899ff" opacity="0.56"/>
-    <ellipse rx="167" ry="76" transform="rotate(67.5)" stroke="#a899ff" opacity="0.56"/>
-    <ellipse rx="167" ry="76" transform="rotate(73.125)" stroke="#a899ff" opacity="0.56"/>
-    <ellipse rx="167" ry="76" transform="rotate(78.75)" stroke="#a899ff" opacity="0.56"/>
-    <ellipse rx="167" ry="76" transform="rotate(84.375)" stroke="#a899ff" opacity="0.56"/>
-    <ellipse rx="167" ry="76" transform="rotate(90)" stroke="#ffed56" opacity="1"/>
-    <ellipse rx="167" ry="76" transform="rotate(95.625)" stroke="#a899ff" opacity="0.56"/>
-    <ellipse rx="167" ry="76" transform="rotate(101.25)" stroke="#a899ff" opacity="0.56"/>
-    <ellipse rx="167" ry="76" transform="rotate(106.875)" stroke="#a899ff" opacity="0.56"/>
-    <ellipse rx="167" ry="76" transform="rotate(112.5)" stroke="#a899ff" opacity="0.56"/>
-    <ellipse rx="167" ry="76" transform="rotate(118.125)" stroke="#a899ff" opacity="0.56"/>
-    <ellipse rx="167" ry="76" transform="rotate(123.75)" stroke="#a899ff" opacity="0.56"/>
-    <ellipse rx="167" ry="76" transform="rotate(129.375)" stroke="#a899ff" opacity="0.56"/>
-    <ellipse rx="167" ry="76" transform="rotate(135)" stroke="#ffed56" opacity="1"/>
-    <ellipse rx="167" ry="76" transform="rotate(140.625)" stroke="#a899ff" opacity="0.56"/>
-    <ellipse rx="167" ry="76" transform="rotate(146.25)" stroke="#a899ff" opacity="0.56"/>
-    <ellipse rx="167" ry="76" transform="rotate(151.875)" stroke="#a899ff" opacity="0.56"/>
-    <ellipse rx="167" ry="76" transform="rotate(157.5)" stroke="#a899ff" opacity="0.56"/>
-    <ellipse rx="167" ry="76" transform="rotate(163.125)" stroke="#a899ff" opacity="0.56"/>
-    <ellipse rx="167" ry="76" transform="rotate(168.75)" stroke="#a899ff" opacity="0.56"/>
-    <ellipse rx="167" ry="76" transform="rotate(174.375)" stroke="#a899ff" opacity="0.56"/>
-    <circle r="195" stroke="#514960" stroke-dasharray="2 8"/>
-    <circle cx="195" r="9" fill="#ffed56"/>
-    <circle cx="-195" r="6" fill="#af9fff"/>
+    <ellipse rx="167" ry="76" transform="rotate(0)" stroke="#e7fa65" opacity="1"/>
+    <ellipse rx="167" ry="76" transform="rotate(5.625)" stroke="#d8e3ff" opacity="0.56"/>
+    <ellipse rx="167" ry="76" transform="rotate(11.25)" stroke="#d8e3ff" opacity="0.56"/>
+    <ellipse rx="167" ry="76" transform="rotate(16.875)" stroke="#d8e3ff" opacity="0.56"/>
+    <ellipse rx="167" ry="76" transform="rotate(22.5)" stroke="#d8e3ff" opacity="0.56"/>
+    <ellipse rx="167" ry="76" transform="rotate(28.125)" stroke="#d8e3ff" opacity="0.56"/>
+    <ellipse rx="167" ry="76" transform="rotate(33.75)" stroke="#d8e3ff" opacity="0.56"/>
+    <ellipse rx="167" ry="76" transform="rotate(39.375)" stroke="#d8e3ff" opacity="0.56"/>
+    <ellipse rx="167" ry="76" transform="rotate(45)" stroke="#e7fa65" opacity="1"/>
+    <ellipse rx="167" ry="76" transform="rotate(50.625)" stroke="#d8e3ff" opacity="0.56"/>
+    <ellipse rx="167" ry="76" transform="rotate(56.25)" stroke="#d8e3ff" opacity="0.56"/>
+    <ellipse rx="167" ry="76" transform="rotate(61.875)" stroke="#d8e3ff" opacity="0.56"/>
+    <ellipse rx="167" ry="76" transform="rotate(67.5)" stroke="#d8e3ff" opacity="0.56"/>
+    <ellipse rx="167" ry="76" transform="rotate(73.125)" stroke="#d8e3ff" opacity="0.56"/>
+    <ellipse rx="167" ry="76" transform="rotate(78.75)" stroke="#d8e3ff" opacity="0.56"/>
+    <ellipse rx="167" ry="76" transform="rotate(84.375)" stroke="#d8e3ff" opacity="0.56"/>
+    <ellipse rx="167" ry="76" transform="rotate(90)" stroke="#e7fa65" opacity="1"/>
+    <ellipse rx="167" ry="76" transform="rotate(95.625)" stroke="#d8e3ff" opacity="0.56"/>
+    <ellipse rx="167" ry="76" transform="rotate(101.25)" stroke="#d8e3ff" opacity="0.56"/>
+    <ellipse rx="167" ry="76" transform="rotate(106.875)" stroke="#d8e3ff" opacity="0.56"/>
+    <ellipse rx="167" ry="76" transform="rotate(112.5)" stroke="#d8e3ff" opacity="0.56"/>
+    <ellipse rx="167" ry="76" transform="rotate(118.125)" stroke="#d8e3ff" opacity="0.56"/>
+    <ellipse rx="167" ry="76" transform="rotate(123.75)" stroke="#d8e3ff" opacity="0.56"/>
+    <ellipse rx="167" ry="76" transform="rotate(129.375)" stroke="#d8e3ff" opacity="0.56"/>
+    <ellipse rx="167" ry="76" transform="rotate(135)" stroke="#e7fa65" opacity="1"/>
+    <ellipse rx="167" ry="76" transform="rotate(140.625)" stroke="#d8e3ff" opacity="0.56"/>
+    <ellipse rx="167" ry="76" transform="rotate(146.25)" stroke="#d8e3ff" opacity="0.56"/>
+    <ellipse rx="167" ry="76" transform="rotate(151.875)" stroke="#d8e3ff" opacity="0.56"/>
+    <ellipse rx="167" ry="76" transform="rotate(157.5)" stroke="#d8e3ff" opacity="0.56"/>
+    <ellipse rx="167" ry="76" transform="rotate(163.125)" stroke="#d8e3ff" opacity="0.56"/>
+    <ellipse rx="167" ry="76" transform="rotate(168.75)" stroke="#d8e3ff" opacity="0.56"/>
+    <ellipse rx="167" ry="76" transform="rotate(174.375)" stroke="#d8e3ff" opacity="0.56"/>
+    <circle r="195" stroke="#a6bbff" stroke-dasharray="2 8"/>
+    <circle cx="195" r="9" fill="#e7fa65"/>
+    <circle cx="-195" r="6" fill="#ffffff"/>
   </g>
-  <g class="arrow"><circle r="43" fill="#ffed56"/>
-  <path d="M-16 16L16 -16M-12 -16H16V12" stroke="#101017" stroke-width="6" fill="none"/></g>
+  <g class="arrow"><circle r="43" fill="#e7fa65"/>
+  <path d="M-16 16L16 -16M-12 -16H16V12" stroke="#18111d" stroke-width="6" fill="none"/></g>
 </g>
-<g font-family="Arial,Helvetica,sans-serif" font-weight="bold" fill="#faf7ed">
-  <circle cx="66" cy="81" r="7" fill="#ffed56"/>
-  <text x="88" y="88" font-size="26" letter-spacing="3" fill="#c6baff">AI / ML ENGINEERING</text>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="bold" fill="#ffffff">
+  <circle cx="66" cy="81" r="7" fill="#e7fa65"/>
+  <text x="88" y="88" font-size="26" letter-spacing="3" fill="#ffffff">AI / ML ENGINEERING</text>
   <text x="51" y="213" font-size="110" letter-spacing="-6">Sailesh</text>
-  <text x="51" y="320" font-size="110" letter-spacing="-6">Chikkam<tspan fill="#ffed56">.</tspan></text>
+  <text x="51" y="320" font-size="110" letter-spacing="-6">Chikkam<tspan fill="#e7fa65">.</tspan></text>
 </g>
-<text x="60" y="384" font-family="Arial, sans-serif" font-size="31" font-weight="bold" fill="#c6baff">Applied ML · LLMs · Agentic AI</text>
+<text x="60" y="384" font-family="Arial, sans-serif" font-size="31" font-weight="bold" fill="#ffffff">Applied ML · LLMs · Agentic AI</text>
 </svg>

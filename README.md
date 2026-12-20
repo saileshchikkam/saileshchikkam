@@ -237,9 +237,9 @@ LLMs · RAG · LangChain · LangGraph · FAISS · ChromaDB · Prompt Engineering
 
 <a href="https://github.com/saileshchikkam?tab=overview"><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=saileshchikkam&theme=github_dark" alt="GitHub contribution activity and profile summary" /></a>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saileshchikkam&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Most Used Languages" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saileshchikkam&layout=compact&hide_border=true&bg_color=283BF0&title_color=E7FA65&text_color=FFFFFF&langs_count=8" alt="Most Used Languages" />
 
-<img width="48%" src="https://streak-stats.demolab.com?user=saileshchikkam&theme=transparent&hide_border=true" alt="GitHub Contribution Streak" />
+<img width="48%" src="https://streak-stats.demolab.com?user=saileshchikkam&theme=dark&background=283BF0&ring=E7FA65&fire=E7FA65&currStreakLabel=E7FA65&hide_border=true" alt="GitHub Contribution Streak" />
 
 </div>
 
@@ -252,9 +252,9 @@ LLMs · RAG · LangChain · LangGraph · FAISS · ChromaDB · Prompt Engineering
 
 <!-- Generated daily by .github/workflows/update-profile-art.yml -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saileshchikkam/saileshchikkam/output/github-contribution-grid-snake-dark.svg?orbit=3" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/saileshchikkam/saileshchikkam/output/github-contribution-grid-snake.svg?orbit=3" />
-  <img src="https://raw.githubusercontent.com/saileshchikkam/saileshchikkam/output/github-contribution-grid-snake.svg?orbit=3" width="100%" alt="Animated snake eating Sailesh Chikkam's GitHub contributions" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saileshchikkam/saileshchikkam/output/github-contribution-grid-snake-dark.svg?orbit=cobalt" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/saileshchikkam/saileshchikkam/output/github-contribution-grid-snake.svg?orbit=cobalt" />
+  <img src="https://raw.githubusercontent.com/saileshchikkam/saileshchikkam/output/github-contribution-grid-snake.svg?orbit=cobalt" width="100%" alt="Animated snake eating Sailesh Chikkam's GitHub contributions" />
 </picture>
 
 </div>
@@ -275,5 +275,5 @@ I’m interested in **AI engineering roles and research collaborations** involvi
 </p>
 
 <p><strong><a href="https://github.com/saileshchikkam?tab=repositories">All repositories</a> &nbsp; / &nbsp; <a href="https://github.com/saileshchikkam/SaileshDevLogs">Development log</a> &nbsp; / &nbsp; <a href="#top">Back to top ↑</a></strong></p>
-<img src="https://komarev.com/ghpvc/?username=saileshchikkam&label=PROFILE%20VIEWS&color=6554aa&style=flat-square" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=saileshchikkam&label=PROFILE%20VIEWS&color=283bf0&style=flat-square" alt="Profile views" />
 </div>

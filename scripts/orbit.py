@@ -31,13 +31,13 @@ def pages(path):
             break
 
 
-def label(x, y, value, size=24, color="#c6baff"):
+def label(x, y, value, size=24, color="#e0e7ff"):
     return f'<text x="{x}" y="{y}" fill="{color}" font-size="{size}">{escape(str(value))}</text>'
 
 
 def save(name, height, body):
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 {height}" width="1080" height="{height}" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-weight="bold">
-<rect width="1080" height="{height}" rx="22" fill="#101017"/>
+<rect width="1080" height="{height}" rx="22" fill="#283bf0" stroke="#7787ff" stroke-width="3"/>
 {chr(10).join(body)}
 </svg>
 """
@@ -54,13 +54,13 @@ def dashboard():
     body = [label(36, 49, "PUBLIC REPOS   /   EXCLUDING FORKS", 26), label(861, 49, TODAY, 28)]
     for i, (title, number) in enumerate(cards):
         x = 36 + 263*i
-        body += [label(x, 139, number, 60, "#ffed56"), label(x, 185, title, 29, "#faf7ed")]
+        body += [label(x, 139, number, 60, "#e7fa65"), label(x, 185, title, 29, "#ffffff")]
     save("dashboard", 222, body)
     mobile = [label(50, 85, "NON-FORK REPOS", 46), label(745, 85, TODAY, 44)]
     for index, (title, number) in enumerate(cards):
         x = 50 + (index % 2) * 506
         y = 239 + (index // 2) * 230
-        mobile += [label(x, y, number, 96, "#ffed56"), label(x, y + 68, title, 51, "#faf7ed")]
+        mobile += [label(x, y, number, 96, "#e7fa65"), label(x, y + 68, title, 51, "#ffffff")]
     save("dashboard-compact", 612, mobile)
     selected = {"SideDock", "COUNTER-037", "DSA_Quick_Prep", "SaileshDevLogs", "OptiForge.Ai",
                 "Agentic_PharmaCo_Intelligence_Platform_APIP", "signal-ai", "VisionLensAi"}
@@ -88,15 +88,15 @@ def calendar():
         months[date.strftime("%Y-%m")] += count
         x = 32 + (date-start).days//7*19
         y = 87 + (date.weekday()+1)%7*19
-        color = ["#272433","#534879","#8571c3","#beaaff","#ffed56"][level]
+        color = ["#17258a","#5268ff","#91a7ff","#d1dcff","#e7fa65"][level]
         body.append(f'<rect x="{x}" y="{y}" width="15" height="15" rx="4" fill="{color}"/>')
-    body += [label(32, 52, f"{sum(months.values()):,} contributions", 34, "#faf7ed"),
+    body += [label(32, 52, f"{sum(months.values()):,} contributions", 34, "#ffffff"),
              label(480, 52, f"Best streak  /  {best} days", 28), label(864,52,days[-1][0],28)]
     for i, (month, value) in enumerate(list(months.items())[-12:]):
         x = 34 + i*85
         height = round(65*value/max(1,max(months.values())))
-        body += [f'<rect x="{x}" y="{327-height}" width="57" height="{height}" rx="5" fill="#a899ff"/>',
-                 label(x, 319-height, value, 24, "#ffed56"), label(x, 359, dt.date.fromisoformat(month+"-01").strftime("%b"), 25)]
+        body += [f'<rect x="{x}" y="{327-height}" width="57" height="{height}" rx="5" fill="#d8e3ff"/>',
+                 label(x, 319-height, value, 24, "#e7fa65"), label(x, 359, dt.date.fromisoformat(month+"-01").strftime("%b"), 25)]
     save("calendar", 382, body)
 
 

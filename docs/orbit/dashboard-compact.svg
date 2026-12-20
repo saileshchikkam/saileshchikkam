@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 612" width="1080" height="612" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-weight="bold">
-<rect width="1080" height="612" rx="22" fill="#101017"/>
-<text x="50" y="85" fill="#c6baff" font-size="46">NON-FORK REPOS</text>
-<text x="745" y="85" fill="#c6baff" font-size="44">2026-12-20</text>
-<text x="50" y="239" fill="#ffed56" font-size="96">32</text>
-<text x="50" y="307" fill="#faf7ed" font-size="51">Repositories</text>
-<text x="556" y="239" fill="#ffed56" font-size="96">10</text>
-<text x="556" y="307" fill="#faf7ed" font-size="51">GitHub stars</text>
-<text x="50" y="469" fill="#ffed56" font-size="96">33</text>
-<text x="50" y="537" fill="#faf7ed" font-size="51">EXE downloads</text>
-<text x="556" y="469" fill="#ffed56" font-size="96">v1.0.2</text>
-<text x="556" y="537" fill="#faf7ed" font-size="51">SideDock</text>
+<rect width="1080" height="612" rx="22" fill="#283bf0" stroke="#7787ff" stroke-width="3"/>
+<text x="50" y="85" fill="#e0e7ff" font-size="46">NON-FORK REPOS</text>
+<text x="745" y="85" fill="#e0e7ff" font-size="44">2026-12-20</text>
+<text x="50" y="239" fill="#e7fa65" font-size="96">32</text>
+<text x="50" y="307" fill="#ffffff" font-size="51">Repositories</text>
+<text x="556" y="239" fill="#e7fa65" font-size="96">10</text>
+<text x="556" y="307" fill="#ffffff" font-size="51">GitHub stars</text>
+<text x="50" y="469" fill="#e7fa65" font-size="96">33</text>
+<text x="50" y="537" fill="#ffffff" font-size="51">EXE downloads</text>
+<text x="556" y="469" fill="#e7fa65" font-size="96">v1.0.2</text>
+<text x="556" y="537" fill="#ffffff" font-size="51">SideDock</text>
 </svg>

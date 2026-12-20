@@ -2,8 +2,8 @@
 <title>SideDock</title>
 <style>
   text{font-weight:700}
-  .paper{fill:#101017}.ink{fill:#faf7ed}.muted{fill:#c6baff}
-  @media(prefers-color-scheme:light){.paper{fill:#f3f1fd}.ink{fill:#19172a}.muted{fill:#5d4a9b}}
+  .paper{fill:#283bf0;stroke:#7787ff;stroke-width:3}.ink{fill:#ffffff}.muted{fill:#e0e7ff}
+  @media(prefers-color-scheme:light){.paper{fill:#edf0ff}.ink{fill:#18111d}.muted{fill:#283bf0}}
   @media(prefers-reduced-motion:no-preference){
     .spin{animation:turn 36s linear infinite}
     .pulse{animation:pulse 3s ease-in-out infinite alternate}
@@ -18,7 +18,7 @@
   @keyframes grow{0%,100%{transform:scaleX(.3)}45%,75%{transform:scaleX(1)}}
 </style>
 <rect width="1080" height="265" rx="22" class="paper"/>
-<text x="42" y="61" font-size="26" class="muted" letter-spacing="2">WINDOWS   /   LOCAL FIRST</text><text x="39" y="151" font-size="79" class="ink" font-weight="bold" letter-spacing="-3">SideDock</text><text x="43" y="211" font-size="32" class="ink" >Clipboard, OCR &amp; dictation</text><rect x="624" y="25" width="410" height="215" rx="15" fill="#262335"/><g transform="translate(731 133)"><g transform="scale(.7)"><g class="spin" stroke="#9c88ec" stroke-width="1.6" fill="none"><ellipse rx="116" ry="52" transform="rotate(0)"/>
+<text x="42" y="61" font-size="26" class="muted" letter-spacing="2">WINDOWS   /   LOCAL FIRST</text><text x="39" y="151" font-size="79" class="ink" font-weight="bold" letter-spacing="-3">SideDock</text><text x="43" y="211" font-size="32" class="ink" >Clipboard, OCR &amp; dictation</text><rect x="624" y="25" width="410" height="215" rx="15" fill="#17258a"/><g transform="translate(731 133)"><g transform="scale(.7)"><g class="spin" stroke="#96acff" stroke-width="1.6" fill="none"><ellipse rx="116" ry="52" transform="rotate(0)"/>
 <ellipse rx="116" ry="52" transform="rotate(11.25)"/>
 <ellipse rx="116" ry="52" transform="rotate(22.5)"/>
 <ellipse rx="116" ry="52" transform="rotate(33.75)"/>
@@ -33,5 +33,5 @@
 <ellipse rx="116" ry="52" transform="rotate(135)"/>
 <ellipse rx="116" ry="52" transform="rotate(146.25)"/>
 <ellipse rx="116" ry="52" transform="rotate(157.5)"/>
-<ellipse rx="116" ry="52" transform="rotate(168.75)"/></g></g></g><clipPath id="window"><rect x="625" y="26" width="408" height="213" rx="14"/></clipPath><g clip-path="url(#window)"><g class="slide"><rect x="827" y="25" width="207" height="215" fill="#171523"/><g transform="translate(841 41)"><rect width="180" height="53" rx="10" fill="#ffed56"/><text x="15" y="34" font-size="22" fill="#101017">Text OCR</text></g><g transform="translate(841 106)"><rect width="180" height="53" rx="10" fill="#c6baff"/><text x="15" y="34" font-size="22" fill="#101017">Voice note</text></g><g transform="translate(841 171)"><rect width="180" height="53" rx="10" fill="#c6baff"/><text x="15" y="34" font-size="22" fill="#101017">Quick-Paste</text></g></g></g>
+<ellipse rx="116" ry="52" transform="rotate(168.75)"/></g></g></g><clipPath id="window"><rect x="625" y="26" width="408" height="213" rx="14"/></clipPath><g clip-path="url(#window)"><g class="slide"><rect x="827" y="25" width="207" height="215" fill="#10194f"/><g transform="translate(841 41)"><rect width="180" height="53" rx="10" fill="#e7fa65"/><text x="15" y="34" font-size="22" fill="#18111d">Text OCR</text></g><g transform="translate(841 106)"><rect width="180" height="53" rx="10" fill="#e0e7ff"/><text x="15" y="34" font-size="22" fill="#18111d">Voice note</text></g><g transform="translate(841 171)"><rect width="180" height="53" rx="10" fill="#e0e7ff"/><text x="15" y="34" font-size="22" fill="#18111d">Quick-Paste</text></g></g></g>
 </svg>
