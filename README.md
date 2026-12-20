@@ -1,3 +1,7 @@
+<table width="100%">
+<tr>
+<td>
+
 <p align="center"><img src="./docs/images/profile-frame.svg" width="100%" alt="" /></p>
 
 <div align="center">
@@ -73,18 +77,45 @@ I'm a Computer Science undergraduate specializing in **Artificial Intelligence a
 
 ### Live applications
 
-| Project | What it does | Technology | Try it |
-|:---|:---|:---|:---|
-| [DOTS-007](./docs/dots-007.md) | Portfolio, engineering deep dives, Learning Lab, community Workbench, and INK | HTML · CSS · JavaScript · Vercel | [Open site](https://dots-007.vercel.app/) |
-| [ResearchMind AI](https://github.com/saileshchikkam/AI_Research_Paper_Accelerator) | Research workspace, PDF analysis and study tools | React · TypeScript · Gemini | [Open app](https://ai-research-paper-accelerator.vercel.app/) |
-| [Signal](https://github.com/saileshchikkam/signal-ai) | Meeting transcription and structured briefs; optional browser-based AI | Whisper · Qwen · Transformers.js | [Open app](https://signal-ai-seven.vercel.app/) |
-| [AI Project Review Board](https://github.com/saileshchikkam/AI_Project_Review_Board) | Three reviewer personas and a chair report; shared browser model or local Ollama models | Qwen · Transformers.js · Ollama · Python | [Open app](https://ai-project-review-board.vercel.app/) |
-| [VisionLens AI](https://github.com/saileshchikkam/VisionLensAi) | Image metrics, interactive CV tools and on-device image classification | React · TypeScript · Canvas · ViT | [Open app](https://vision-lens-ai.vercel.app/) |
-| [Moderation Lab](https://github.com/saileshchikkam/SaaS-base-Hate-Speech-detection-Egine) | Human-review text classification research demo using a trained Naive Bayes model | scikit-learn · NLTK · Python · JavaScript | [Open app](https://moderation-lab-eight.vercel.app/) |
-| [PV Assistant](https://github.com/saileshchikkam/AI-Pharmacovigilance-Chatbot) | Educational ADR reporting demo; optional local Ollama integration | Python · Ollama · JavaScript | [Open guided demo](https://saileshchikkam.github.io/AI-Pharmacovigilance-Chatbot/) |
-| [Ascend Habit Tracker](https://github.com/saileshchikkam/ascend-habit-tracker) | Habits, streaks, XP, focus timer and journal; device mode | React · TypeScript · Firebase | [Open app](https://my-habit-traker-rho.vercel.app/) |
-| [OptiForge.AI](https://github.com/saileshchikkam/OptiForge.Ai) | Code translation, validation and benchmarking workflow | Python · Java · C++ · LLMs | [Open app](https://optiforge-ai.onrender.com/) |
-| [Xebia LMS](https://github.com/saileshchikkam/Xebia-LMS-project) | Learning management platform project | TypeScript | [Open app](https://xebia-lms-project.vercel.app/) |
+- **[DOTS-007](./docs/dots-007.md)** · [Open site](https://dots-007.vercel.app/)  
+  Portfolio, engineering deep dives, Learning Lab, community Workbench, and INK  
+  <sub>HTML · CSS · JavaScript · Vercel</sub>
+
+- **[ResearchMind AI](https://github.com/saileshchikkam/AI_Research_Paper_Accelerator)** · [Open app](https://ai-research-paper-accelerator.vercel.app/)  
+  Research workspace, PDF analysis and study tools  
+  <sub>React · TypeScript · Gemini</sub>
+
+- **[Signal](https://github.com/saileshchikkam/signal-ai)** · [Open app](https://signal-ai-seven.vercel.app/)  
+  Meeting transcription and structured briefs; optional browser-based AI  
+  <sub>Whisper · Qwen · Transformers.js</sub>
+
+- **[AI Project Review Board](https://github.com/saileshchikkam/AI_Project_Review_Board)** · [Open app](https://ai-project-review-board.vercel.app/)  
+  Three reviewer personas and a chair report; shared browser model or local Ollama models  
+  <sub>Qwen · Transformers.js · Ollama · Python</sub>
+
+- **[VisionLens AI](https://github.com/saileshchikkam/VisionLensAi)** · [Open app](https://vision-lens-ai.vercel.app/)  
+  Image metrics, interactive CV tools and on-device image classification  
+  <sub>React · TypeScript · Canvas · ViT</sub>
+
+- **[Moderation Lab](https://github.com/saileshchikkam/SaaS-base-Hate-Speech-detection-Egine)** · [Open app](https://moderation-lab-eight.vercel.app/)  
+  Human-review text classification research demo using a trained Naive Bayes model  
+  <sub>scikit-learn · NLTK · Python · JavaScript</sub>
+
+- **[PV Assistant](https://github.com/saileshchikkam/AI-Pharmacovigilance-Chatbot)** · [Open guided demo](https://saileshchikkam.github.io/AI-Pharmacovigilance-Chatbot/)  
+  Educational ADR reporting demo; optional local Ollama integration  
+  <sub>Python · Ollama · JavaScript</sub>
+
+- **[Ascend Habit Tracker](https://github.com/saileshchikkam/ascend-habit-tracker)** · [Open app](https://my-habit-traker-rho.vercel.app/)  
+  Habits, streaks, XP, focus timer and journal; device mode  
+  <sub>React · TypeScript · Firebase</sub>
+
+- **[OptiForge.AI](https://github.com/saileshchikkam/OptiForge.Ai)** · [Open app](https://optiforge-ai.onrender.com/)  
+  Code translation, validation and benchmarking workflow  
+  <sub>Python · Java · C++ · LLMs</sub>
+
+- **[Xebia LMS](https://github.com/saileshchikkam/Xebia-LMS-project)** · [Open app](https://xebia-lms-project.vercel.app/)  
+  Learning management platform project  
+  <sub>TypeScript</sub>
 
 > Signal, Review Board, and VisionLens download model weights for optional browser AI. Ascend supports device-local use. PV Assistant is an educational reporting demo, and Moderation Lab is a research tool for human review.
 
@@ -179,3 +210,7 @@ I'm a Computer Science undergraduate specializing in **Artificial Intelligence a
 </div>
 
 <p align="center"><img src="./docs/images/profile-frame.svg" width="100%" alt="" /></p>
+
+</td>
+</tr>
+</table>
