@@ -1,3 +1,5 @@
+<p align="center"><img src="./docs/images/profile-frame.svg" width="100%" alt="" /></p>
+
 <div align="center">
 
 <h3><code>SAILESH CHIKKAM</code></h3>
@@ -12,6 +14,7 @@
 <p>
 <a href="https://www.linkedin.com/in/sailesh-chikkam-ba58952ab/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 <a href="https://github.com/saileshchikkam?tab=repositories"><img src="https://img.shields.io/badge/GitHub-My_Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub projects" /></a>
+<a href="https://dots-007.vercel.app/"><img src="https://img.shields.io/badge/DOTS--007-Explore-F8E44D?style=for-the-badge&labelColor=201528" alt="Explore the DOTS-007 website" /></a>
 <a href="https://optiforge-ai.onrender.com"><img src="https://img.shields.io/badge/OptiForge.AI-Try_It-334155?style=for-the-badge&logo=render&logoColor=white" alt="Try OptiForge AI" /></a>
 <a href="https://github.com/saileshchikkam/SideDock/releases/download/v1.0.2/SideDock-Setup-1.0.2.exe"><img src="https://img.shields.io/badge/SideDock-Install_for_Windows-30343A?style=for-the-badge&logo=windows&logoColor=white" alt="Download official SideDock setup EXE directly" /></a>
 </p>
@@ -72,6 +75,7 @@ I'm a Computer Science undergraduate specializing in **Artificial Intelligence a
 
 | Project | What it does | Technology | Try it |
 |:---|:---|:---|:---|
+| [DOTS-007](./docs/dots-007.md) | Portfolio, engineering deep dives, Learning Lab, community Workbench, and INK | HTML · CSS · JavaScript · Vercel | [Open site](https://dots-007.vercel.app/) |
 | [ResearchMind AI](https://github.com/saileshchikkam/AI_Research_Paper_Accelerator) | Research workspace, PDF analysis and study tools | React · TypeScript · Gemini | [Open app](https://ai-research-paper-accelerator.vercel.app/) |
 | [Signal](https://github.com/saileshchikkam/signal-ai) | Meeting transcription and structured briefs; optional browser-based AI | Whisper · Qwen · Transformers.js | [Open app](https://signal-ai-seven.vercel.app/) |
 | [AI Project Review Board](https://github.com/saileshchikkam/AI_Project_Review_Board) | Three reviewer personas and a chair report; shared browser model or local Ollama models | Qwen · Transformers.js · Ollama · Python | [Open app](https://ai-project-review-board.vercel.app/) |
@@ -173,3 +177,5 @@ I'm a Computer Science undergraduate specializing in **Artificial Intelligence a
 </p>
 
 </div>
+
+<p align="center"><img src="./docs/images/profile-frame.svg" width="100%" alt="" /></p>
