@@ -2,8 +2,8 @@
 <title>DOTS-007</title>
 <style>
   text{font-weight:700}
-  .paper{fill:#283bf0;stroke:#7787ff;stroke-width:3}.ink{fill:#ffffff}.muted{fill:#e0e7ff}
-  @media(prefers-color-scheme:light){.paper{fill:#edf0ff}.ink{fill:#18111d}.muted{fill:#283bf0}}
+  .paper{fill:#2b3137;stroke:#747e86;stroke-width:2}.ink{fill:#ffffff}.muted{fill:#d5dcdf}
+  @media(prefers-color-scheme:light){.paper{fill:#fafbfc}.ink{fill:#12191e}.muted{fill:#24292e}}
   @media(prefers-reduced-motion:no-preference){
     .spin{animation:turn 36s linear infinite}
     .pulse{animation:pulse 3s ease-in-out infinite alternate}
@@ -18,6 +18,6 @@
   @keyframes grow{0%,100%{transform:scaleX(.3)}45%,75%{transform:scaleX(1)}}
 </style>
 <rect width="620" height="515" rx="22" class="paper"/>
-<text x="42" y="61" font-size="29" class="muted" letter-spacing="2">PORTFOLIO   /   PUBLISHING</text><text x="39" y="151" font-size="79" class="ink" font-weight="bold" letter-spacing="-3">DOTS-007</text><text x="43" y="211" font-size="36" class="ink" >Designs Over The Space</text><g transform="translate(-505 244)"><g transform="translate(823 132)"><g class="spin"><circle transform="rotate(0)" cx="86" r="31" fill="#e7fa65"/><circle transform="rotate(51.42857142857143)" cx="86" r="31" fill="#ff8866"/><circle transform="rotate(102.85714285714286)" cx="86" r="31" fill="#ff82b5"/><circle transform="rotate(154.28571428571428)" cx="86" r="31" fill="#bbd0ff"/><circle transform="rotate(205.71428571428572)" cx="86" r="31" fill="#81b6ff"/><circle transform="rotate(257.14285714285717)" cx="86" r="31" fill="#68d6ae"/><circle transform="rotate(308.57142857142856)" cx="86" r="31" fill="#ffc479"/></g><circle fill="#e7fa65" r="28"/><path d="M-10 10L10 -10H-7M10 -10V7" stroke="#18111d" fill="none" stroke-width="4"/></g>
+<text x="42" y="61" font-size="29" class="muted" letter-spacing="2">PORTFOLIO   /   PUBLISHING</text><text x="39" y="151" font-size="79" class="ink" font-weight="bold" letter-spacing="-3">DOTS-007</text><text x="43" y="211" font-size="36" class="ink" >Designs Over The Space</text><g transform="translate(-505 244)"><g transform="translate(823 132)"><g class="spin"><circle transform="rotate(0)" cx="86" r="31" fill="#2dba4e"/><circle transform="rotate(51.42857142857143)" cx="86" r="31" fill="#8e9b94"/><circle transform="rotate(102.85714285714286)" cx="86" r="31" fill="#c8d4ca"/><circle transform="rotate(154.28571428571428)" cx="86" r="31" fill="#71c68c"/><circle transform="rotate(205.71428571428572)" cx="86" r="31" fill="#72847a"/><circle transform="rotate(257.14285714285717)" cx="86" r="31" fill="#9bd9aa"/><circle transform="rotate(308.57142857142856)" cx="86" r="31" fill="#52665a"/></g><circle fill="#2dba4e" r="28"/><path d="M-10 10L10 -10H-7M10 -10V7" stroke="#12191e" fill="none" stroke-width="4"/></g>
 </g>
 </svg>
