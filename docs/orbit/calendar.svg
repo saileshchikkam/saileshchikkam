@@ -347,9 +347,9 @@
 <rect x="963" y="106" width="15" height="15" rx="4" fill="#116329"/>
 <rect x="963" y="125" width="15" height="15" rx="4" fill="#394149"/>
 <rect x="963" y="144" width="15" height="15" rx="4" fill="#394149"/>
-<rect x="963" y="163" width="15" height="15" rx="4" fill="#394149"/>
-<rect x="963" y="182" width="15" height="15" rx="4" fill="#394149"/>
-<rect x="963" y="201" width="15" height="15" rx="4" fill="#394149"/>
+<rect x="963" y="163" width="15" height="15" rx="4" fill="#116329"/>
+<rect x="963" y="182" width="15" height="15" rx="4" fill="#116329"/>
+<rect x="963" y="201" width="15" height="15" rx="4" fill="#116329"/>
 <rect x="982" y="87" width="15" height="15" rx="4" fill="#394149"/>
 <rect x="982" y="106" width="15" height="15" rx="4" fill="#394149"/>
 <rect x="982" y="125" width="15" height="15" rx="4" fill="#394149"/>
@@ -363,12 +363,13 @@
 <rect x="1001" y="144" width="15" height="15" rx="4" fill="#394149"/>
 <rect x="1001" y="163" width="15" height="15" rx="4" fill="#394149"/>
 <rect x="1001" y="182" width="15" height="15" rx="4" fill="#394149"/>
-<rect x="1001" y="201" width="15" height="15" rx="4" fill="#394149"/>
-<rect x="1020" y="87" width="15" height="15" rx="4" fill="#394149"/>
-<rect x="1020" y="106" width="15" height="15" rx="4" fill="#394149"/>
-<text x="32" y="52" fill="#ffffff" font-size="34">600 contributions</text>
+<rect x="1001" y="201" width="15" height="15" rx="4" fill="#116329"/>
+<rect x="1020" y="87" width="15" height="15" rx="4" fill="#116329"/>
+<rect x="1020" y="106" width="15" height="15" rx="4" fill="#116329"/>
+<rect x="1020" y="125" width="15" height="15" rx="4" fill="#116329"/>
+<text x="32" y="52" fill="#ffffff" font-size="34">623 contributions</text>
 <text x="480" y="52" fill="#d5dcdf" font-size="28">Best streak  /  29 days</text>
-<text x="864" y="52" fill="#d5dcdf" font-size="28">2026-12-28</text>
+<text x="864" y="52" fill="#d5dcdf" font-size="28">2026-12-29</text>
 <rect x="34" y="327" width="57" height="0" rx="5" fill="#9bd9aa"/>
 <text x="34" y="319" fill="#62d981" font-size="24">0</text>
 <text x="34" y="359" fill="#d5dcdf" font-size="25">Jan</text>
@@ -402,7 +403,7 @@
 <rect x="884" y="269" width="57" height="58" rx="5" fill="#9bd9aa"/>
 <text x="884" y="261" fill="#62d981" font-size="24">120</text>
 <text x="884" y="359" fill="#d5dcdf" font-size="25">Nov</text>
-<rect x="969" y="315" width="57" height="12" rx="5" fill="#9bd9aa"/>
-<text x="969" y="307" fill="#62d981" font-size="24">25</text>
+<rect x="969" y="304" width="57" height="23" rx="5" fill="#9bd9aa"/>
+<text x="969" y="296" fill="#62d981" font-size="24">48</text>
 <text x="969" y="359" fill="#d5dcdf" font-size="25">Dec</text>
 </svg>
