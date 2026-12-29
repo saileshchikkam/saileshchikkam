@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="265" viewBox="0 0 1080 265" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif">
+<title>COUNTER-037</title>
+<style>
+  text{font-weight:700}
+  .paper{fill:#2b3137;stroke:#747e86;stroke-width:2}.ink{fill:#ffffff}.muted{fill:#d5dcdf}
+  @media(prefers-color-scheme:light){.paper{fill:#fafbfc}.ink{fill:#12191e}.muted{fill:#24292e}}
+  @media(prefers-reduced-motion:no-preference){
+    .spin{animation:turn 36s linear infinite}
+    .pulse{animation:pulse 3s ease-in-out infinite alternate}
+    .flow{animation:flow 3s linear infinite}
+    .slide{animation:slide 5s ease-in-out infinite}
+    .grow{animation:grow 5s ease-in-out infinite}
+  }
+  @keyframes turn{to{transform:rotate(360deg)}}
+  @keyframes pulse{to{transform:scale(1.13)}}
+  @keyframes flow{to{stroke-dashoffset:-84}}
+  @keyframes slide{0%,100%{transform:translateX(135px)}25%,78%{transform:translateX(0)}}
+  @keyframes grow{0%,100%{transform:scaleX(.3)}45%,75%{transform:scaleX(1)}}
+</style>
+<rect width="1080" height="265" rx="22" class="paper"/>
+<text x="42" y="61" font-size="26" class="muted" letter-spacing="2">WINDOWS   /   ANDROID</text><text x="39" y="151" font-size="72" class="ink" font-weight="bold" letter-spacing="-3">COUNTER-037</text><text x="43" y="211" font-size="32" class="ink" >Offline GST Billing Studio</text>
+<g transform="translate(630 26)">
+  <rect width="350" height="203" rx="14" fill="#18241f" stroke="#74857e" stroke-width="3"/>
+  <rect x="13" y="14" width="324" height="174" rx="7" fill="#f4f7f5"/>
+  <text x="32" y="54" font-size="24" fill="#24292e">Invoice</text>
+  <path d="M32 76h105m22 0h81M32 100h93m34 0h81M32 124h106m21 0h81" stroke="#9aaea1" stroke-width="7"/>
+  <path d="M32 157h86m70 0h52" stroke="#218739" stroke-width="10"/>
+  <rect x="274" y="27" width="117" height="190" rx="19" fill="#202a25" stroke="#80968b" stroke-width="3"/>
+  <path d="M309 44h47" stroke="#a5b8ad" stroke-width="5" stroke-linecap="round"/>
+  <g transform="translate(332 115)">
+    <circle r="36" fill="#2dba4e" class="pulse"/>
+    <path d="M-17 0l12 12 23 -25" fill="none" stroke="#102117" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <text x="332" y="185" text-anchor="middle" font-size="20" fill="white">Saved</text>
+</g>
+</svg>

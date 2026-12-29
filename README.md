@@ -3,9 +3,9 @@
 
 <a href="https://dots-007.vercel.app/"><img src="./docs/images/sailesh-orbit.svg" width="100%" alt="Sailesh Chikkam · Applied ML, LLM engineering and agentic AI" /></a>
 
-<h3>I build AI tools that people can test for themselves.</h3>
+<h3>I build AI tools and offline software for everyday work.</h3>
 
-<p>Dictate a note offline, trace a meeting decision to its source, or check whether a faster program still gives the right answer.</p>
+<p>Issue a GST invoice from a phone, dictate a note offline, or trace a meeting decision to its source.</p>
 
 <p><strong>B.Tech in Computer Science (AI &amp; ML) · Takshashila University, India · Class of 2027</strong></p>
 
@@ -13,6 +13,7 @@
 <a href="https://dots-007.vercel.app/about.html#resume"><img src="./docs/orbit/resume.svg" height="44" alt="Résumé" /></a>
 <a href="https://www.linkedin.com/in/sailesh-chikkam-ba58952ab/"><img src="./docs/orbit/linkedin.svg" height="44" alt="LinkedIn" /></a>
 <a href="https://dots-007.vercel.app/"><img src="./docs/orbit/dots.svg" height="44" alt="DOTS-007" /></a>
+<a href="https://github.com/saileshchikkam/COUNTER-037/releases/tag/v1.0.0"><img src="./docs/orbit/counter-link.svg" height="44" alt="COUNTER-037 releases" /></a>
 <a href="https://github.com/saileshchikkam/SideDock/releases/download/v1.0.2/SideDock-Setup-1.0.2.exe"><img src="./docs/orbit/sidedock.svg" height="44" alt="SideDock EXE" /></a>
 <a href="https://optiforge-ai.onrender.com/"><img src="./docs/orbit/forge-link.svg" height="44" alt="OptiForge.AI" /></a>
 </p>
@@ -26,8 +27,34 @@
 
 **[SideDock downloads](https://github.com/saileshchikkam/SideDock/releases)** count Windows installers currently listed on stable releases. Repeat downloads count separately.
 
+**[COUNTER-037 releases](https://github.com/saileshchikkam/COUNTER-037/releases)** &nbsp; [![Latest stable version](https://img.shields.io/github/v/release/saileshchikkam/COUNTER-037?style=flat-square&color=238636)](https://github.com/saileshchikkam/COUNTER-037/releases/latest) &nbsp; [![Release asset downloads](https://img.shields.io/github/downloads/saileshchikkam/COUNTER-037/total?style=flat-square&label=asset%20downloads&color=24292e)](https://github.com/saileshchikkam/COUNTER-037/releases)
+
 <a name="featured-projects"></a>
 <h2><img src="./docs/orbit/featured-projects.svg" width="40" height="40" align="absmiddle" alt="" /> &nbsp;Featured projects</h2>
+
+<a name="counter-037"></a>
+<p align="center">
+<a href="https://github.com/saileshchikkam/COUNTER-037"><picture><source media="(max-width: 640px)" srcset="./docs/orbit/counter-compact.svg" /><img src="./docs/orbit/counter.svg" width="100%" alt="COUNTER-037 · Offline GST Billing Studio for Windows and Android" /></picture></a>
+</p>
+
+**I built COUNTER-037 to help my father with billing.** He wrote GST invoices by hand, copied returning customers’ details and tallied the bills again at month-end. Now one sale creates a PDF, a searchable invoice and an entry in the sales report.
+
+**[Download Windows x64](https://github.com/saileshchikkam/COUNTER-037/releases/download/v1.0.0/COUNTER-037-Setup-1.0.0-x64.exe) · [Download Android 14+ APK](https://github.com/saileshchikkam/COUNTER-037/releases/download/v1.0.0/COUNTER-037-1.0.0.apk) · [v1.0.0 release](https://github.com/saileshchikkam/COUNTER-037/releases/tag/v1.0.0)**
+
+The Windows installer is unsigned. [Verify the checksums](https://github.com/saileshchikkam/COUNTER-037/releases/download/v1.0.0/SHA256SUMS-1.0.0.txt) and [review setup and billing activation](https://github.com/saileshchikkam/COUNTER-037#installation).
+
+<a href="https://github.com/saileshchikkam/COUNTER-037#at-the-counter"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saileshchikkam/COUNTER-037/main/docs/images/billing-studio-dark.png" /><img src="https://raw.githubusercontent.com/saileshchikkam/COUNTER-037/main/docs/images/billing-studio-light.png" width="100%" alt="Windows Billing Studio with GST totals beside the A4 invoice preview" /></picture></a>
+
+<details>
+<summary><strong>Android walkthrough and Desktop Link</strong></summary>
+
+![Android billing, customer details and PDF preview](https://raw.githubusercontent.com/saileshchikkam/COUNTER-037/main/docs/images/mobile-billing.png)
+
+A phone can bill independently or pair with Windows over a local network. In paired mode, only one device can finalize invoices for a series at a time. The other can save drafts. When they reconnect, the devices exchange signed receipts and original PDFs.
+
+**[Source code](https://github.com/saileshchikkam/COUNTER-037) · [Desktop Link](https://github.com/saileshchikkam/COUNTER-037#desktop-link) · [Engineering](https://github.com/saileshchikkam/COUNTER-037#engineering) · [Backup and recovery](https://github.com/saileshchikkam/COUNTER-037#data-protection-and-recovery)**
+
+</details>
 
 <p align="center">
 <a href="https://dots-007.vercel.app/"><picture><source media="(max-width: 640px)" srcset="./docs/orbit/designs-compact.svg" /><img src="./docs/orbit/designs.svg" width="100%" alt="DOTS-007 · Designs Over The Space" />
@@ -113,9 +140,11 @@ Local Ollama or an API model generates a candidate. OptiForge compiles or runs i
 <a name="live-applications"></a>
 <h2><img src="./docs/orbit/live-applications.svg" width="40" height="40" align="absmiddle" alt="" /> &nbsp;Live applications</h2>
 
-Select a card to launch the app.
+Select a card to open a web app or download a desktop or mobile release.
 
 <p align="center">
+<a href="https://github.com/saileshchikkam/COUNTER-037/releases/tag/v1.0.0"><img src="./docs/orbit/gallery/billing.svg" width="410" alt="COUNTER-037 · Download offline GST billing for Windows and Android" /></a>
+<a href="https://github.com/saileshchikkam/SideDock/releases/tag/v1.0.2"><img src="./docs/orbit/gallery/sidedock.svg" width="410" alt="SideDock · Windows clipboard and offline voice notes" /></a>
 <a href="https://dots-007.vercel.app/"><img src="./docs/orbit/gallery/dots.svg" width="410" alt="DOTS-007 — Explore projects and essays" /></a>
 <a href="https://ai-research-paper-accelerator.vercel.app/"><img src="./docs/orbit/gallery/paper.svg" width="410" alt="ResearchMind AI — Turn a PDF into study notes" /></a>
 <a href="https://signal-ai-seven.vercel.app/"><img src="./docs/orbit/gallery/signal.svg" width="410" alt="Signal — Trace decisions to a transcript" /></a>
@@ -130,7 +159,7 @@ Select a card to launch the app.
 
 **Project links** · [DOTS-007 overview](./docs/dots-007.md)
 
-**Source code** · [ResearchMind AI](https://github.com/saileshchikkam/AI_Research_Paper_Accelerator) · [Signal](https://github.com/saileshchikkam/signal-ai) · [AI Project Review Board](https://github.com/saileshchikkam/AI_Project_Review_Board) · [VisionLens AI](https://github.com/saileshchikkam/VisionLensAi) · [Moderation Lab](https://github.com/saileshchikkam/SaaS-base-Hate-Speech-detection-Egine)  
+**Source code** · [COUNTER-037](https://github.com/saileshchikkam/COUNTER-037) · [SideDock](https://github.com/saileshchikkam/SideDock) · [ResearchMind AI](https://github.com/saileshchikkam/AI_Research_Paper_Accelerator) · [Signal](https://github.com/saileshchikkam/signal-ai) · [AI Project Review Board](https://github.com/saileshchikkam/AI_Project_Review_Board) · [VisionLens AI](https://github.com/saileshchikkam/VisionLensAi) · [Moderation Lab](https://github.com/saileshchikkam/SaaS-base-Hate-Speech-detection-Egine)  
 [PV Assistant](https://github.com/saileshchikkam/AI-Pharmacovigilance-Chatbot) · [Ascend Habit Tracker](https://github.com/saileshchikkam/ascend-habit-tracker) · [OptiForge.AI](https://github.com/saileshchikkam/OptiForge.Ai) · [Xebia LMS](https://github.com/saileshchikkam/Xebia-LMS-project)
 
 <a name="evaluation"></a>
@@ -145,11 +174,11 @@ Fewer than half the examples flagged as hate belonged to that class. That’s wh
 <h2><img src="./docs/orbit/active-development.svg" width="40" height="40" align="absmiddle" alt="" /> &nbsp;In development</h2>
 
 <p align="center">
-<a href="https://github.com/saileshchikkam/COUNTER-037"><img src="./docs/orbit/gallery/billing.svg" width="410" alt="COUNTER-037 · V0.6 — GST invoices · PDF · Backup recovery" /></a>
+
 <a href="https://github.com/saileshchikkam/Agentic_PharmaCo_Intelligence_Platform_APIP"><img src="./docs/orbit/gallery/apip.svg" width="410" alt="APIP · MedAssist — Confirm symptoms in fictional cases" /></a>
 </p>
 
-[Billing Studio acceptance audit](https://github.com/saileshchikkam/COUNTER-037/blob/main/docs/audits/V0.6-ACCEPTANCE-AUDIT.md) · [APIP research evidence](https://github.com/saileshchikkam/Agentic_PharmaCo_Intelligence_Platform_APIP#research-and-verification-evidence)
+[APIP research evidence](https://github.com/saileshchikkam/Agentic_PharmaCo_Intelligence_Platform_APIP#research-and-verification-evidence)
 
 ### Recent pushes
 
@@ -166,6 +195,8 @@ Fewer than half the examples flagged as hate belonged to that class. That’s wh
 <h2><img src="./docs/orbit/technical-expertise.svg" width="40" height="40" align="absmiddle" alt="" /> &nbsp;Technical expertise</h2>
 
 **Python and PyTorch** for model experiments, **React and FastAPI** for browser tools, and **Qt and SQLite** for local desktop applications.
+
+**[COUNTER-037 engineering](https://github.com/saileshchikkam/COUNTER-037#engineering)** · React and Qt WebEngine on Windows, React Native on Android, and separate Python and Kotlin implementations of GST validation. Both platforms store invoices locally in SQLite.
 
 ![Technology map · machine learning, applications and infrastructure](./docs/orbit/constellation.svg)
 
