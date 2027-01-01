@@ -369,43 +369,44 @@
 <rect x="1020" y="125" width="15" height="15" rx="4" fill="#116329"/>
 <rect x="1020" y="144" width="15" height="15" rx="4" fill="#116329"/>
 <rect x="1020" y="163" width="15" height="15" rx="4" fill="#116329"/>
+<rect x="1020" y="182" width="15" height="15" rx="4" fill="#394149"/>
 <text x="32" y="52" fill="#ffffff" font-size="34">630 contributions</text>
 <text x="480" y="52" fill="#d5dcdf" font-size="28">Best streak  /  29 days</text>
-<text x="864" y="52" fill="#d5dcdf" font-size="28">2026-12-31</text>
-<rect x="34" y="327" width="57" height="0" rx="5" fill="#9bd9aa"/>
-<text x="34" y="319" fill="#62d981" font-size="24">0</text>
-<text x="34" y="359" fill="#d5dcdf" font-size="25">Jan</text>
-<rect x="119" y="326" width="57" height="1" rx="5" fill="#9bd9aa"/>
-<text x="119" y="318" fill="#62d981" font-size="24">3</text>
-<text x="119" y="359" fill="#d5dcdf" font-size="25">Feb</text>
+<text x="864" y="52" fill="#d5dcdf" font-size="28">2027-01-01</text>
+<rect x="34" y="326" width="57" height="1" rx="5" fill="#9bd9aa"/>
+<text x="34" y="318" fill="#62d981" font-size="24">3</text>
+<text x="34" y="359" fill="#d5dcdf" font-size="25">Feb</text>
+<rect x="119" y="327" width="57" height="0" rx="5" fill="#9bd9aa"/>
+<text x="119" y="319" fill="#62d981" font-size="24">0</text>
+<text x="119" y="359" fill="#d5dcdf" font-size="25">Mar</text>
 <rect x="204" y="327" width="57" height="0" rx="5" fill="#9bd9aa"/>
 <text x="204" y="319" fill="#62d981" font-size="24">0</text>
-<text x="204" y="359" fill="#d5dcdf" font-size="25">Mar</text>
-<rect x="289" y="327" width="57" height="0" rx="5" fill="#9bd9aa"/>
-<text x="289" y="319" fill="#62d981" font-size="24">0</text>
-<text x="289" y="359" fill="#d5dcdf" font-size="25">Apr</text>
-<rect x="374" y="262" width="57" height="65" rx="5" fill="#9bd9aa"/>
-<text x="374" y="254" fill="#62d981" font-size="24">135</text>
-<text x="374" y="359" fill="#d5dcdf" font-size="25">May</text>
-<rect x="459" y="327" width="57" height="0" rx="5" fill="#9bd9aa"/>
-<text x="459" y="319" fill="#62d981" font-size="24">0</text>
-<text x="459" y="359" fill="#d5dcdf" font-size="25">Jun</text>
-<rect x="544" y="294" width="57" height="33" rx="5" fill="#9bd9aa"/>
-<text x="544" y="286" fill="#62d981" font-size="24">68</text>
-<text x="544" y="359" fill="#d5dcdf" font-size="25">Jul</text>
-<rect x="629" y="302" width="57" height="25" rx="5" fill="#9bd9aa"/>
-<text x="629" y="294" fill="#62d981" font-size="24">52</text>
-<text x="629" y="359" fill="#d5dcdf" font-size="25">Aug</text>
-<rect x="714" y="287" width="57" height="40" rx="5" fill="#9bd9aa"/>
-<text x="714" y="279" fill="#62d981" font-size="24">84</text>
-<text x="714" y="359" fill="#d5dcdf" font-size="25">Sep</text>
-<rect x="799" y="273" width="57" height="54" rx="5" fill="#9bd9aa"/>
-<text x="799" y="265" fill="#62d981" font-size="24">113</text>
-<text x="799" y="359" fill="#d5dcdf" font-size="25">Oct</text>
-<rect x="884" y="269" width="57" height="58" rx="5" fill="#9bd9aa"/>
-<text x="884" y="261" fill="#62d981" font-size="24">120</text>
-<text x="884" y="359" fill="#d5dcdf" font-size="25">Nov</text>
-<rect x="969" y="301" width="57" height="26" rx="5" fill="#9bd9aa"/>
-<text x="969" y="293" fill="#62d981" font-size="24">55</text>
-<text x="969" y="359" fill="#d5dcdf" font-size="25">Dec</text>
+<text x="204" y="359" fill="#d5dcdf" font-size="25">Apr</text>
+<rect x="289" y="262" width="57" height="65" rx="5" fill="#9bd9aa"/>
+<text x="289" y="254" fill="#62d981" font-size="24">135</text>
+<text x="289" y="359" fill="#d5dcdf" font-size="25">May</text>
+<rect x="374" y="327" width="57" height="0" rx="5" fill="#9bd9aa"/>
+<text x="374" y="319" fill="#62d981" font-size="24">0</text>
+<text x="374" y="359" fill="#d5dcdf" font-size="25">Jun</text>
+<rect x="459" y="294" width="57" height="33" rx="5" fill="#9bd9aa"/>
+<text x="459" y="286" fill="#62d981" font-size="24">68</text>
+<text x="459" y="359" fill="#d5dcdf" font-size="25">Jul</text>
+<rect x="544" y="302" width="57" height="25" rx="5" fill="#9bd9aa"/>
+<text x="544" y="294" fill="#62d981" font-size="24">52</text>
+<text x="544" y="359" fill="#d5dcdf" font-size="25">Aug</text>
+<rect x="629" y="287" width="57" height="40" rx="5" fill="#9bd9aa"/>
+<text x="629" y="279" fill="#62d981" font-size="24">84</text>
+<text x="629" y="359" fill="#d5dcdf" font-size="25">Sep</text>
+<rect x="714" y="273" width="57" height="54" rx="5" fill="#9bd9aa"/>
+<text x="714" y="265" fill="#62d981" font-size="24">113</text>
+<text x="714" y="359" fill="#d5dcdf" font-size="25">Oct</text>
+<rect x="799" y="269" width="57" height="58" rx="5" fill="#9bd9aa"/>
+<text x="799" y="261" fill="#62d981" font-size="24">120</text>
+<text x="799" y="359" fill="#d5dcdf" font-size="25">Nov</text>
+<rect x="884" y="301" width="57" height="26" rx="5" fill="#9bd9aa"/>
+<text x="884" y="293" fill="#62d981" font-size="24">55</text>
+<text x="884" y="359" fill="#d5dcdf" font-size="25">Dec</text>
+<rect x="969" y="327" width="57" height="0" rx="5" fill="#9bd9aa"/>
+<text x="969" y="319" fill="#62d981" font-size="24">0</text>
+<text x="969" y="359" fill="#d5dcdf" font-size="25">Jan</text>
 </svg>
